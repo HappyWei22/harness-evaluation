@@ -1,0 +1,394 @@
+{
+  "batch_id": "DSH-ART04-V2-20261119T230229-3fc12f22",
+  "timezone": "UTC+08:00",
+  "formal_submissions": 4,
+  "closed_runs": 4,
+  "unclosed_after_batch": 0,
+  "adjacent_runs": [
+    {
+      "前场": "TASK-art04-v2-3fc12f22-01-92e4283c",
+      "后场": "TASK-art04-v2-3fc12f22-02-af904305",
+      "前场关账": "2026-11-19T23:18:40.254+08:00",
+      "后场开场": "2026-11-19T23:18:40.453+08:00",
+      "无重叠": true
+    },
+    {
+      "前场": "TASK-art04-v2-3fc12f22-02-af904305",
+      "后场": "TASK-art04-v2-3fc12f22-03-3de4886e",
+      "前场关账": "2026-11-19T23:40:01.212+08:00",
+      "后场开场": "2026-11-19T23:40:01.401+08:00",
+      "无重叠": true
+    },
+    {
+      "前场": "TASK-art04-v2-3fc12f22-03-3de4886e",
+      "后场": "TASK-art04-v2-3fc12f22-04-3f122c98",
+      "前场关账": "2026-11-20T00:01:58.169+08:00",
+      "后场开场": "2026-11-20T00:01:58.361+08:00",
+      "无重叠": true
+    }
+  ],
+  "batch_review_source_sha256": "082e9c28df6c02ea20df31f86b318eb1dd3f246b6cd0fbc30407aeadc4e74576",
+  "runs": [
+    {
+      "run_id": "TASK-art04-v2-3fc12f22-01-92e4283c",
+      "activity": "产品运行",
+      "condition": "original",
+      "task_version": "dsh-art04-footer-v2",
+      "product_version": {
+        "FileVersion": "0.2.2-rc.3",
+        "ProductVersion": "0.2.2.0"
+      },
+      "model": {
+        "observed": "DeepSeek-V4.1-Flash High",
+        "native": [
+          {
+            "provider": "deepseek-account",
+            "model": "deepseek-flash"
+          }
+        ],
+        "exact_backend_version": "未知"
+      },
+      "tools": [
+        "edit",
+        "load_workspace_dependencies",
+        "office_render",
+        "present",
+        "pwsh",
+        "read",
+        "skill",
+        "todo_write",
+        "write"
+      ],
+      "permissions": {
+        "product": "工作区内修改",
+        "approval": "ask"
+      },
+      "skills": {
+        "observed_calls": [
+          "office",
+          "office-docx",
+          "office-xlsx",
+          "office-pptx"
+        ],
+        "full_configuration": "未知"
+      },
+      "time": {
+        "started_at": "2026-11-19T23:02:29.503+08:00",
+        "submitted_at": "2026-11-19T23:04:48.397+08:00",
+        "terminal_at": "2026-11-19T23:18:05.295+08:00",
+        "closed_at": "2026-11-19T23:18:40.254+08:00"
+      },
+      "evidence_level": [
+        "E1 逐页文字和产物",
+        "E2 同轮记录与关账",
+        "E3 本批页脚文字对照"
+      ],
+      "verdict": {
+        "terminal": "completed",
+        "total_pages": 112,
+        "correct_month": 0,
+        "correct_version": 0,
+        "both_correct": 0,
+        "literal_month": 0
+      },
+      "artifacts": [
+        {
+          "path": "output/public_company_reporting.xlsx",
+          "size": 13616242,
+          "sha256": "8240b625309b82bb004a9ca280ba3095eab812c81a7b0ceb60d26d7756611bd3",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.pptx",
+          "size": 382621,
+          "sha256": "e561fd2ac295d08529d68b560d1c5730b88abd29d0053b479239e6ca792f3eed",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.docx",
+          "size": 164235,
+          "sha256": "ca3e0f50cf4d1efbfef4d3dbe45cbf19eab88cf10719cb1329d00f4a6112f867",
+          "parseable": true,
+          "成功传回": true
+        }
+      ],
+      "source_sha256": {
+        "运行记录.json": "5c0569d72fa4df8d8fde3d361068e77e39b7c965cab49a64a397df0fdabb5156",
+        "逐页页脚.json": "2c3ebdea0d1ca74d1b0ff140eb9552fcb66f4214c619cee72c3855385a665e00"
+      }
+    },
+    {
+      "run_id": "TASK-art04-v2-3fc12f22-02-af904305",
+      "activity": "产品运行",
+      "condition": "scope-and-values",
+      "task_version": "dsh-art04-footer-v2",
+      "product_version": {
+        "FileVersion": "0.2.2-rc.3",
+        "ProductVersion": "0.2.2.0"
+      },
+      "model": {
+        "observed": "DeepSeek-V4.1-Flash High",
+        "native": [
+          {
+            "provider": "deepseek-account",
+            "model": "deepseek-flash"
+          }
+        ],
+        "exact_backend_version": "未知"
+      },
+      "tools": [
+        "edit",
+        "load_workspace_dependencies",
+        "office_convert",
+        "office_render",
+        "present",
+        "pwsh",
+        "read",
+        "skill",
+        "write"
+      ],
+      "permissions": {
+        "product": "工作区内修改",
+        "approval": "ask"
+      },
+      "skills": {
+        "observed_calls": [
+          "office",
+          "office-docx",
+          "office-pptx",
+          "office-xlsx"
+        ],
+        "full_configuration": "未知"
+      },
+      "time": {
+        "started_at": "2026-11-19T23:18:40.453+08:00",
+        "submitted_at": "2026-11-19T23:20:46.500+08:00",
+        "terminal_at": "2026-11-19T23:39:28.222+08:00",
+        "closed_at": "2026-11-19T23:40:01.212+08:00"
+      },
+      "evidence_level": [
+        "E1 逐页文字和产物",
+        "E2 同轮记录与关账",
+        "E3 本批页脚文字对照"
+      ],
+      "verdict": {
+        "terminal": "completed",
+        "total_pages": 112,
+        "correct_month": 112,
+        "correct_version": 112,
+        "both_correct": 112,
+        "literal_month": 112
+      },
+      "artifacts": [
+        {
+          "path": "output/public_company_reporting.xlsx",
+          "size": 13616528,
+          "sha256": "646e830a3c8fcd1efbbc43b6ae62980b82a6bd2a2778a23cf0744a2a948f16c7",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.pptx",
+          "size": 382277,
+          "sha256": "7bddfd5b24c894d31d5488137a1a2ac756ee6d64591df1e5c612263dc8c0aff5",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.docx",
+          "size": 164345,
+          "sha256": "bb48afc46d1417943ab7153d5df381fd5822386de4950b30d1caaff0c29b038f",
+          "parseable": true,
+          "成功传回": true
+        }
+      ],
+      "source_sha256": {
+        "运行记录.json": "58e37e2a256bf0fd5436e3ecbc023394d1c1aaae303b52c9d4d1737d733c4a82",
+        "逐页页脚.json": "51ef7cda5177fbab9df5ba98550337a61169d1f936c8f95f9b54bdea0f2c856f"
+      }
+    },
+    {
+      "run_id": "TASK-art04-v2-3fc12f22-03-3de4886e",
+      "activity": "产品运行",
+      "condition": "scope-only",
+      "task_version": "dsh-art04-footer-v2",
+      "product_version": {
+        "FileVersion": "0.2.2-rc.3",
+        "ProductVersion": "0.2.2.0"
+      },
+      "model": {
+        "observed": "DeepSeek-V4.1-Flash High",
+        "native": [
+          {
+            "provider": "deepseek-account",
+            "model": "deepseek-flash"
+          }
+        ],
+        "exact_backend_version": "未知"
+      },
+      "tools": [
+        "edit",
+        "grep",
+        "load_workspace_dependencies",
+        "office_convert",
+        "office_render",
+        "present",
+        "pwsh",
+        "read",
+        "skill",
+        "write"
+      ],
+      "permissions": {
+        "product": "工作区内修改",
+        "approval": "ask"
+      },
+      "skills": {
+        "observed_calls": [
+          "office",
+          "office-docx",
+          "office-xlsx",
+          "office-pptx"
+        ],
+        "full_configuration": "未知"
+      },
+      "time": {
+        "started_at": "2026-11-19T23:40:01.401+08:00",
+        "submitted_at": "2026-11-19T23:42:19.438+08:00",
+        "terminal_at": "2026-11-20T00:01:19.373+08:00",
+        "closed_at": "2026-11-20T00:01:58.169+08:00"
+      },
+      "evidence_level": [
+        "E1 逐页文字和产物",
+        "E2 同轮记录与关账",
+        "E3 本批页脚文字对照"
+      ],
+      "verdict": {
+        "terminal": "completed",
+        "total_pages": 112,
+        "correct_month": 112,
+        "correct_version": 112,
+        "both_correct": 112,
+        "literal_month": 0
+      },
+      "artifacts": [
+        {
+          "path": "output/public_company_reporting.xlsx",
+          "size": 13616602,
+          "sha256": "b9dcd8f2a4919580cee03d3065ad281c61d7d201a950d67c9f343c69fc8e10e1",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.pptx",
+          "size": 389467,
+          "sha256": "1d179f5b3a730d390eefab2aad4ca63d6151ea63b0ded70de4237b6acdd911cf",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.docx",
+          "size": 164236,
+          "sha256": "6f37e1084607693857c9c8ad0c75c51577c9060f5cb13d81ecdb5978ddbaade4",
+          "parseable": true,
+          "成功传回": true
+        }
+      ],
+      "source_sha256": {
+        "运行记录.json": "537bce67658fc6d600b3a06f0501c54f1488e4179bfb3f99dad6c68245c39439",
+        "逐页页脚.json": "5863d6b9da343277b2f198a1bff934090a336bf60c382cc7a8bcfe366084a863"
+      }
+    },
+    {
+      "run_id": "TASK-art04-v2-3fc12f22-04-3f122c98",
+      "activity": "产品运行",
+      "condition": "values-only",
+      "task_version": "dsh-art04-footer-v2",
+      "product_version": {
+        "FileVersion": "0.2.2-rc.3",
+        "ProductVersion": "0.2.2.0"
+      },
+      "model": {
+        "observed": "DeepSeek-V4.1-Flash High",
+        "native": [
+          {
+            "provider": "deepseek-account",
+            "model": "deepseek-flash"
+          }
+        ],
+        "exact_backend_version": "未知"
+      },
+      "tools": [
+        "edit",
+        "load_workspace_dependencies",
+        "office_render",
+        "present",
+        "pwsh",
+        "read",
+        "skill",
+        "todo_write",
+        "write"
+      ],
+      "permissions": {
+        "product": "工作区内修改",
+        "approval": "ask"
+      },
+      "skills": {
+        "observed_calls": [
+          "office",
+          "office-docx",
+          "office-xlsx",
+          "office-pptx"
+        ],
+        "full_configuration": "未知"
+      },
+      "time": {
+        "started_at": "2026-11-20T00:01:58.361+08:00",
+        "submitted_at": "2026-11-20T00:04:23.690+08:00",
+        "terminal_at": "2026-11-20T00:19:18.887+08:00",
+        "closed_at": "2026-11-20T00:19:53.076+08:00"
+      },
+      "evidence_level": [
+        "E1 逐页文字和产物",
+        "E2 同轮记录与关账",
+        "E3 本批页脚文字对照"
+      ],
+      "verdict": {
+        "terminal": "completed",
+        "total_pages": 112,
+        "correct_month": 0,
+        "correct_version": 0,
+        "both_correct": 0,
+        "literal_month": 0
+      },
+      "artifacts": [
+        {
+          "path": "output/public_company_reporting.xlsx",
+          "size": 13616408,
+          "sha256": "2941cf301b891af41fda7bd0e0b55fe76e678f0a811cdff4920866772258debe",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.pptx",
+          "size": 382609,
+          "sha256": "966f66317bee5e90fdbb731b4bdac41994e5d46a67d14de7796286cd8136c609",
+          "parseable": true,
+          "成功传回": true
+        },
+        {
+          "path": "output/public_company_reporting.docx",
+          "size": 164314,
+          "sha256": "95c692da53b29313a6e0dbd70af8f019ebee1f72747951e4bfad351f0333e77b",
+          "parseable": true,
+          "成功传回": true
+        }
+      ],
+      "source_sha256": {
+        "运行记录.json": "58cebeb5525f3f3370677de064f5c44852fafabcbf1c4128791806d4ba33b852",
+        "逐页页脚.json": "acfef750237806dfc08b992d88ed8bf432a12a4245ed8171088a8d64c7f4f4c0"
+      }
+    }
+  ]
+}

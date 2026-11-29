@@ -5,3 +5,5 @@ cases/CTX02/提示词/05-执行背景2.md whitespace=-blank-at-eof
 evidence/workbuddy-mkdir/2026-10-28/ABA/tool-return.txt -text whitespace=cr-at-eol
 # 本包的公开副本指纹以 LF 字节计算。
 evidence/windows-issue3-minimal-2026-11-22/** text eol=lf
+# 实机产物样例保持原字节，包括 Windows 换行。
+evidence/windows-workbench-multiproduct-2026-11-29/samples/*.txt -text whitespace=cr-at-eol

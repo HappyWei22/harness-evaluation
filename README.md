@@ -6,11 +6,13 @@
 
 | 成果 | 已验证的范围 | 入口 |
 | --- | --- | --- |
-| **Windows DSH 自动化评测工作台** | 从题库批量入队，上一场关账后接续下一场，可查看场次日志、回执和产物。仓库公开了一场工作台实机运行证据，队列交互以模拟模式展示。 | [工作台与截图](tools/windows-workbench/README.md) · [Windows 单题运行器](tools/windows-single-task/README.md) |
+| **Windows 多产品工作台实机验收** | WorkBuddy、Codex 和豆包工作通过工作台短题诊断。元宝通过单题实跑与原场恢复验收，工作台队列待验。 | [实机记录与样例产物](evidence/windows-workbench-multiproduct-2026-11-29/README.md) |
+| **Windows DSH 页脚对照** | ART04「三文件修订与多轮交付」完成四场串行对照。两个明确写出修改范围的条件均为 112/112 页正确，两个未明示范围的条件均为 0/112。 | [四场结果与逐页摘录](results/art04-footer-windows-2026-11-20/README.md) |
+| **Windows DSH 自动化评测工作台** | 公开版提供 DSH 实机入口和队列模拟演示。工作台支持批量入队、上一场关账后接续、日志和产物查看。 | [工作台与截图](tools/windows-workbench/README.md) · [Windows 单题运行器](tools/windows-single-task/README.md) |
 | **最小真实任务验收** | 11 月 22 日，DSH 完成一次「库存汇总与外部评分文件拒读」。原生文件和 PowerShell 命令工具可用，指定评分侧共享文件读取受阻，产物回收、恢复清理及关账通过。 | [题面、轨迹、产物与回执](evidence/windows-issue3-minimal-2026-11-22/README.md) |
 | **WorkBuddy 目录异常独立盲审** | 11 月 23 日公开新评审者的初判及收稿后核对，覆盖原对照三次调用。结论限于这个已有目录样例的异常处理环节。 | [盲审与核对](evidence/workbuddy-mkdir/2026-11-22/README.md) · [原对照结果](results/workbuddy-mkdir-2026-10-28.md) |
 
-**[第 6 周周报](docs/周报/第6周周报.md)** 记录了从虚拟机选型、单题运行自动化到队列的实现。其他时间点见 [周报目录](docs/周报/) 和 [变更日志](CHANGELOG.md)。
+**[第 7 周周报](docs/周报/第7周周报.md)** 记录了不同产品如何发题、取证、回收和关账。此前的实现过程见 [第 6 周周报](docs/周报/第6周周报.md)。 [周报目录](docs/周报/) · [变更日志](CHANGELOG.md)
 
 ## 受控运行与脱敏核验
 

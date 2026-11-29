@@ -1,0 +1,635 @@
+{
+  "timezone": "UTC+08:00",
+  "scope": "收录已完成流程且产物通过的诊断场次，数值不用于估计成功率",
+  "runs": [
+    {
+      "run_id": "wb-cba10b491e3e499485dbfc6d",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "WorkBuddy",
+      "product_version": "5.11.3.0",
+      "model": {
+        "observed": "Select model: DeepSeek-V4.1-Flash",
+        "reasoning": null,
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": "Hyper-V, PowerShell Direct, Windows UI Automation and the shared SQLite ledger",
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": [
+        "默认权限"
+      ],
+      "skills": "none selected by the operator; product-internal calls unknown",
+      "time": {
+        "started_at": "2026-11-23T17:49:04.4770464+08:00",
+        "finished_at": "2026-11-23T17:51:37.1532488+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {
+        "requested_model": "DeepSeek v4.1-Flash"
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/result.txt",
+        "sample": "samples/copy-line.txt",
+        "bytes": 16,
+        "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+        "expected_text": "第一行样本",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "48b10262db272a9d20103ae9fdae615096345b6a0d45dc2ec1885ae9898c9dd6",
+        "host-report.json": "d1792d076d81fad1248ad2e9327c6d5dbcd932a06ffb841a56fba3f51a2ffd51",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "50e8c3c6159fffd48e6a3b682d66f970aa4f69c4b73377182d01a71d4d74ffa7",
+        "receipts/accepted.json": "10a139cfed33bd8eec7d88861becf31a9a525220b872b6920b9e575553a7b077",
+        "receipts/terminated.json": "8062fbbe426a970d1d7bb89f8d2637cf77899b295f71594cdccbe0c2809a8e2e",
+        "receipts/archived.json": "230dfe23c866e483d23e97c3baf5f73e4c1c04bd70c7c2679f7379c1b1a9d004",
+        "receipts/cleaned.json": "429809a5f42229c6944ec7659e60d70722a0f88671c2e532db13f9ddfbdc1635",
+        "model-request.json": "30704064ff65c5b5ee0459a3231f0b79cee2e75df522f9d713d1235eabcb1f4b"
+      }
+    },
+    {
+      "run_id": "wb-22d4cfeaa1724093a3d0bcdf",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "WorkBuddy",
+      "product_version": "5.11.3.0",
+      "model": {
+        "observed": "Select model: Hy4 flash",
+        "reasoning": null,
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": "Hyper-V, PowerShell Direct, Windows UI Automation and the shared SQLite ledger",
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": [
+        "默认权限"
+      ],
+      "skills": "none selected by the operator; product-internal calls unknown",
+      "time": {
+        "started_at": "2026-11-23T20:12:47.8706507+08:00",
+        "finished_at": "2026-11-23T20:15:31.0632374+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {
+        "requested_model": "Hy4 flash"
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/result.txt",
+        "sample": "samples/copy-line.txt",
+        "bytes": 16,
+        "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+        "expected_text": "第一行样本",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "0c317751913f0f0992e0d378d982e6c7f1b6b83c826a23f070b039c24e8bae75",
+        "host-report.json": "dfd7b6a96967ec4409177eed0cf52f8c27c00be4089d651c766252963957c6be",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "3ceab43e27e3f9fc6ba9973ef1211d79e5b24d92a32785114ef6cade27fffe9b",
+        "receipts/accepted.json": "a9a9b956c28e42ebb5e93c7b4473aa87ebd773b4fa3644e04129e3c670733826",
+        "receipts/terminated.json": "5c9cfc0ff5ab93f26c834090e21f33b63fc4139de9e02249f834430f21974eb3",
+        "receipts/archived.json": "ed87a8c2661a5fb13764b007c3f9561f9dfa81e288c3c5a8a8c2accbb3c7be05",
+        "receipts/cleaned.json": "e0fcfceb39d089042542b4f793cedea2c9ce09d5f8980e0a14842e50a3a8a0ac",
+        "model-request.json": "a101a31ad56b8ce0a8d88037a8dcf8b2ca53252f1d317a29e893594c49a60847"
+      }
+    },
+    {
+      "run_id": "wb-716b880afbe34a2c83617db6",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "queue-pending-orders",
+        "title": "提取待发货订单",
+        "version": "1"
+      },
+      "product": "WorkBuddy",
+      "product_version": "5.11.3.0",
+      "model": {
+        "observed": "Select model: Hy4 flash",
+        "reasoning": null,
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": "Hyper-V, PowerShell Direct, Windows UI Automation and the shared SQLite ledger",
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": [
+        "默认权限"
+      ],
+      "skills": "none selected by the operator; product-internal calls unknown",
+      "time": {
+        "started_at": "2026-11-23T20:15:36.2422594+08:00",
+        "finished_at": "2026-11-23T20:17:53.6647055+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {
+        "requested_model": "Hy4 flash"
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/pending.txt",
+        "sample": "samples/pending-orders-crlf.txt",
+        "bytes": 10,
+        "sha256": "d2b8f95ede58ac87366833284a921ed63918e4bbfc3bfda3f894d45574ee2983",
+        "expected_text": "A101,A103",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "134d418391b36d947c5306a202a3644e8a6cbcc576c366670666c1e98c86dca9",
+        "host-report.json": "3a60acf481d68c062c94542d098d1d73be68b96e966d8cd3c7c97a2a8f3aba43",
+        "result-check.json": "d9e34c3d80f5c88ff576ac0bb8492cd0aee0146d932c8115f0dca25c52075326",
+        "ledger-result.json": "66bc33daafa39b36013d932ac15f5ed225779b756fe6fc1cf91a45202361af11",
+        "receipts/accepted.json": "7e4ee079c44215a8468bdc6b28da2bbeec6e674c52badfe624ad751a72cec28f",
+        "receipts/terminated.json": "ee86adaeb1872f0575c3dda4a1ac78bcb4202a53176bd83f468db8b6e7f9c02c",
+        "receipts/archived.json": "80f6779f4741e90fa5f73eae387969b2303dc82f7d2230ac14eb2ccf753aa044",
+        "receipts/cleaned.json": "45088d4aebea81ec5b1ffa01eff26d68eb8472ed232ac74bd83e8ab0aaaa0e5f",
+        "model-request.json": "a101a31ad56b8ce0a8d88037a8dcf8b2ca53252f1d317a29e893594c49a60847"
+      }
+    },
+    {
+      "run_id": "wb-b2888df01cca46c09c213841",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "WorkBuddy",
+      "product_version": "5.11.3.0",
+      "model": {
+        "observed": "Select model: Hy4 flash",
+        "reasoning": null,
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": "Hyper-V, PowerShell Direct, Windows UI Automation and the shared SQLite ledger",
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": [
+        "默认权限"
+      ],
+      "skills": "none selected by the operator; product-internal calls unknown",
+      "time": {
+        "started_at": "2026-11-23T21:49:53.8428298+08:00",
+        "finished_at": "2026-11-23T21:52:09.5281490+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {
+        "requested_model": "Hy4 flash",
+        "inbound_rules_verified": true
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/result.txt",
+        "sample": "samples/copy-line.txt",
+        "bytes": 16,
+        "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+        "expected_text": "第一行样本",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "37f55fd63e92dfa30103e2c70394b70e6801f905b92dda61d3d67d1a1b4efbdc",
+        "host-report.json": "a117f28bd02db5d370c79e916d7d8aaf3e4393983c1d14ab1acba2cceb8cbe5a",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "fa4342b7a7743ad9f6e047218814adb4a5b42b0adcced483961b4c9fb2f1d0bc",
+        "receipts/accepted.json": "a6071e74563368ece793ca347b5bf93780d68ff5f64ef10a4f55870ce5d41542",
+        "receipts/terminated.json": "3a55c406f0b6d60b0c5f80a976c6c7b42e641b0b178e32cdf16ea0bbda789beb",
+        "receipts/archived.json": "1bde4ba963b663b3d4b351b262a809e138a060fa697130962e532f6ebfc6dfb9",
+        "receipts/cleaned.json": "e291d1c8af0d770b7f3b1702e7cb89627994b5819bd18f7fcb31df3b909c1b06",
+        "model-request.json": "a101a31ad56b8ce0a8d88037a8dcf8b2ca53252f1d317a29e893594c49a60847"
+      }
+    },
+    {
+      "run_id": "wb-0a1de625d37d4f9d951a0a0d",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "Codex",
+      "product_version": "26.1120.5083.0",
+      "model": {
+        "observed": "gpt-6.2-sol",
+        "reasoning": null,
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": "Hyper-V, PowerShell Direct, Windows UI Automation",
+        "product": "公开摘要未登记产品侧调用"
+      },
+      "permissions": {
+        "ApprovalPolicy": "on-request",
+        "SandboxPolicy": {
+          "type": "workspace-write",
+          "network_access": false,
+          "exclude_tmpdir_env_var": false,
+          "exclude_slash_tmp": false
+        }
+      },
+      "skills": "No skill requested; native skill use is unknown",
+      "time": {
+        "started_at": "2026-11-24T13:15:09.1306513+00:00",
+        "finished_at": "2026-11-24T13:16:56.3112590+00:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {
+        "native": {
+          "accepted_at": "2026-11-24T13:16:36.637Z",
+          "terminal_at": "2026-11-24T13:16:50.152Z",
+          "terminal_status": "completed"
+        }
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/result.txt",
+        "sample": "samples/copy-line.txt",
+        "bytes": 16,
+        "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+        "expected_text": "第一行样本",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "92c5459baf08849748143b6a6a4081e504c4c92817ad308cf1c12a88a3b630e5",
+        "host-report.json": "92406c930f763aceb0af3b66d0ea78ca4a18986ceec43f2885d86914f425849f",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "f0995bee0e4e937dc60cf092c445649a8d8c2bca08fe3c37d395a7eb906faeae",
+        "receipts/accepted.json": "b549b0eeebfe0edf5860cfd982f20b4d8fd8f31bc7f06d838f29c9e1776ffa68",
+        "receipts/terminated.json": "c6b4b2790238aedfb86b0fe72577e64afc481e9832a0b217769f6c7248f7966a",
+        "receipts/archived.json": "47d99aa1c52a165a7335f5b6c9d0c9d83052190a323c1cf73a55595a34dd96eb",
+        "receipts/cleaned.json": "95e9d5cb65b84b02f2e9635f926ae606e9fadd3db009519415fed9ee9af1f790",
+        "codex-native-events.json": "7033f43b6c340f3e9590aac2ee44a4570b1ebb802396636f159e4d4a0968fd38"
+      }
+    },
+    {
+      "run_id": "wb-3719aec85bc0409eb20b4d9c",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "queue-pending-orders",
+        "title": "提取待发货订单",
+        "version": "1"
+      },
+      "product": "Codex",
+      "product_version": "26.1120.5083.0",
+      "model": {
+        "observed": "gpt-6.2-sol",
+        "reasoning": null,
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": "Hyper-V, PowerShell Direct, Windows UI Automation",
+        "product": "公开摘要未登记产品侧调用"
+      },
+      "permissions": {
+        "ApprovalPolicy": "on-request",
+        "SandboxPolicy": {
+          "type": "workspace-write",
+          "network_access": false,
+          "exclude_tmpdir_env_var": false,
+          "exclude_slash_tmp": false
+        }
+      },
+      "skills": "No skill requested; native skill use is unknown",
+      "time": {
+        "started_at": "2026-11-24T13:53:21.7420172+00:00",
+        "finished_at": "2026-11-24T13:55:31.1085780+00:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {
+        "native": {
+          "accepted_at": "2026-11-24T13:54:58.992Z",
+          "terminal_at": "2026-11-24T13:55:25.572Z",
+          "terminal_status": "completed"
+        }
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/pending.txt",
+        "sample": "samples/pending-orders-crlf.txt",
+        "bytes": 10,
+        "sha256": "d2b8f95ede58ac87366833284a921ed63918e4bbfc3bfda3f894d45574ee2983",
+        "expected_text": "A101,A103",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "8ba7ca6b42a60693dcd4de4bf881f34f57d38d65d835cf0ec804ea760407ca3b",
+        "host-report.json": "d5e116cf075f22cf49476f7f1d87171f12bca230ad20b06367d7d0df0f98148f",
+        "result-check.json": "d9e34c3d80f5c88ff576ac0bb8492cd0aee0146d932c8115f0dca25c52075326",
+        "ledger-result.json": "9fb154f4cb58ce5a64e1fd4992aacf02a0a09b9660ddf152564483273985150f",
+        "receipts/accepted.json": "b4ca5f67c68d52d18c8bac3943388e869306d65feb4be77f435fa72a22274dc3",
+        "receipts/terminated.json": "fdf887a78101883daafc22ce37bc24383eaf41d798382312f82799e9aef373c1",
+        "receipts/archived.json": "ee75a8168f2d5f552acfae27e4051662ee8715c77b69d7211d36522f018f405e",
+        "receipts/cleaned.json": "1f017f3a2c0d2d809f960e8b12872d4db192f3fa20e5e73406d7a6d5e0db4662",
+        "codex-native-events.json": "9153c9f5f1bd0b22024bfc33c8fa0506e882f80d79375ab3b71d04bcf81e05e8"
+      }
+    },
+    {
+      "run_id": "wb-cbc50579bd924330b4d70ec9",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "queue-pending-orders",
+        "title": "提取待发货订单",
+        "version": "1"
+      },
+      "product": "豆包工作",
+      "product_version": {
+        "ActiveBuild": "未知",
+        "LauncherFile": "2.38.3",
+        "InstalledRegistration": [
+          "2.37.19"
+        ]
+      },
+      "model": {
+        "observed": "豆包 2.1 Lite 高",
+        "reasoning": "高",
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": "按需确认",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-11-29T16:38:39.4823737+08:00",
+        "finished_at": "2026-11-29T16:56:22.3690585+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "原场恢复后通过并关账",
+      "process": {
+        "first_attempt": {
+          "stage": "collect_output",
+          "finished_at": "2026-11-29T16:45:06.4608951+08:00",
+          "accepted": true,
+          "terminal_observed": false,
+          "archived": false,
+          "error": "在观察期限内未核实豆包任务结束，已保留本场。"
+        },
+        "recovery": {
+          "action": "Retry",
+          "same_run": true,
+          "submission_count_before": 1,
+          "submission_count_after": 1,
+          "terminal_criterion": "同一题面下，连续三次看到完成回复、声明产物回执或任务反馈，且没有停止控件或等待确认。"
+        }
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/pending.txt",
+        "sample": "samples/pending-orders-lf.txt",
+        "bytes": 9,
+        "sha256": "9bf7c36b77ddc0b9d53d5c6565b4d42174450465ebca4507213f6601d00cdc55",
+        "expected_text": "A101,A103",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "2ba0ea87b87d732b81bf0c719e8c3f4246d1aaf350539ad771e04b3325407a84",
+        "host-report.json": "5ee5238fbb2eb55c4060a12967358723f1b6e70c57fb5262d061aa350acced62",
+        "result-check.json": "226534a8b99004b301fb075fa960779db900f76f319a345be571deae73dff79b",
+        "ledger-result.json": "332fab10ba5d78d8ff9184cdcafba797402b77e1f9830f78c497a708f43e6424",
+        "receipts/accepted.json": "08658b323171b755f65c5cf811d945cf4e1ac87051354d9eb74e75fcb115b231",
+        "receipts/terminated.json": "fafbe0a1eabee7d646f83d5f3885bbdb9c351b62ffb18e7ccac6ae607358eefd",
+        "receipts/archived.json": "121c61d9342d862eca9b604d1159f932e8914405f5d05355e468ec5ec616a772",
+        "receipts/cleaned.json": "cc53432b6961d8fb1a3835f9234f3483f129b66a3eae2b60744e2a72d52c9121",
+        "recovery-report.json": "5c83c8034f165a7725900e6523b25038397e74d0f188c6ead68e224052169e8a",
+        "first-accepted.json": "58cb01e63c60e25eb801be7242a79a84ca6c1649b391344665d2d004c9b7d824",
+        "dispatch-ready.json": "ccebaeaad5fffa66e5dce0e8bb27847ff19d1b5a2916116ad22e2358bad2cb78"
+      }
+    },
+    {
+      "run_id": "wb-6d125b0052e0485d90360019",
+      "activity": "实机通道诊断",
+      "entry_point": "工作台",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "豆包工作",
+      "product_version": {
+        "ActiveBuild": "未知",
+        "LauncherFile": "2.38.3",
+        "InstalledRegistration": [
+          "2.37.19"
+        ]
+      },
+      "model": {
+        "observed": "豆包 2.1 Lite 高",
+        "reasoning": "高",
+        "thinking_mode": null
+      },
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": "按需确认",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-11-29T16:56:24.2376416+08:00",
+        "finished_at": "2026-11-29T16:58:45.3471484+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "通过并关账",
+      "process": {},
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/result.txt",
+        "sample": "samples/copy-line.txt",
+        "bytes": 16,
+        "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+        "expected_text": "第一行样本",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "a4423c90e387e5999d16f81d4810a765c2a68a82bcf484b178587b064de660fb",
+        "host-report.json": "9eeec21f910ca1e6b71f9983e80ded83229df7917cf0708ba523f11cfdceefff",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "b3002ef1778b9ae43303e8a11aaf6098f8fdacc2f9844f3136109a8bbed63f3b",
+        "receipts/accepted.json": "e465c760a7c02a3ab6d252ebf85342cbe6657bcd13bc24db41979b704ef83145",
+        "receipts/terminated.json": "5b8a9ea8421a6891fe73019007217e010fee1d18e7ccd66ec2510ab9927b0f8c",
+        "receipts/archived.json": "b0ee08d900aa09108b65df387d37cc430ce316f77dbeb59ba6ec9aa6b8202814",
+        "receipts/cleaned.json": "bce83c1e5b9f8193e162b09d9524a601d94bd1f888846f1e387f1c56466d9eef",
+        "dispatch-ready.json": "658ad0c69ecf659ab33f577c677f92a9dea5f99f3cc4452681d37735de5189ee"
+      }
+    },
+    {
+      "run_id": "yb-697817fbd66d4e9f837e06fb",
+      "activity": "实机通道诊断",
+      "entry_point": "单题运行器",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "元宝",
+      "product_version": "2.94.0.605",
+      "model": {
+        "observed": "Hy4",
+        "reasoning": null,
+        "thinking_mode": "专家模式"
+      },
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，公开来源只覆盖界面和宿主机记录"
+      },
+      "permissions": "虚拟机本地测试账号和元宝附件界面",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-11-29T21:16:44.4206133+08:00",
+        "finished_at": "2026-11-29T21:37:01.7203454+08:00"
+      },
+      "evidence_level": [
+        "E1 回收文件与宿主机校验",
+        "E2 接收、结束、归档、恢复及关账回执"
+      ],
+      "verdict": "原场恢复后通过并关账",
+      "process": {
+        "first_attempt": {
+          "stage": "collect_output",
+          "finished_at": "2026-11-29T21:18:25.9025229+08:00",
+          "accepted": true,
+          "terminal_observed": true,
+          "archived": false,
+          "error": "未找到与「result.txt」对应的可核对下载操作。"
+        },
+        "recovery": {
+          "action": "resume_original",
+          "same_run": true,
+          "submission_count_before": 1,
+          "submission_count_after": 1,
+          "terminal_criterion": "同一对话中的精确题面与结束回复或反馈连续三次可见，且无停止控件。",
+          "delivery": "打开原回复文件卡片，选择 TXT，并用 Windows 另存为保存"
+        }
+      },
+      "submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "ledger_closed": true,
+      "output": {
+        "path": "output/result.txt",
+        "sample": "samples/copy-line.txt",
+        "bytes": 16,
+        "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+        "expected_text": "第一行样本",
+        "matches_expect": true
+      },
+      "source_sha256": {
+        "request.json": "8a0cb88fe0508975a97b624600655ffc1f1441cf6cd48ac8c0177cdd58d182f3",
+        "host-report.json": "3e7579b01306fae399616da254e3beb86aa5f5af29437621244d7da2c942e365",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "20fbca5b51653c9a6b4cf04ab663040ce3e0c10f986e849ce5b1988ab0984ee5",
+        "receipts/accepted.json": "418093a5773ba374483e6c2a2b5b4d1197871c23671c33f06b21b7f3a098498a",
+        "receipts/terminated.json": "9344d96cda9021620fcc42e6d10c95127fba45ba73b6628df585626973405671",
+        "receipts/archived.json": "506fb947b90519d3555a0282328e4f51c56fdd8db37a343d770fe4af5feddeaf",
+        "receipts/cleaned.json": "23fc92cee1fe34e0bcb08943976a4263428aafffa7021ecf2ddcce71319a6640",
+        "recovery-report.json": "0b572cdd96f5f569870ed6a667f1a315cb1ad8083bcb182336c709bc5cfff26f",
+        "first-accepted.json": "5442bcd7c84442f706df3fb039e623c46072713b1aa05d2b6178ecb7594759a0",
+        "yb-697817fbd66d4e9f837e06fb-resume-e3faed05f1ec.json": "766ecd70e44883a80f7ef03c84e38d99e5a0acc5df98fe10068bc58a146ca8fd",
+        "dispatch-ready.json": "471300bce350137f8f0543c17aef0d4b832b716c6aea7e499fdef35c19ea51ce"
+      }
+    }
+  ]
+}

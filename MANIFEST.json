@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-29",
   "scope": "本公开包实际文件指纹，排除本清单自身。",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 547,
-      "sha256": "e36e63c8e111b3f9fbaae4308d96951d16a1e6d11ad8ebc2bf806ae1b434e402"
+      "bytes": 702,
+      "sha256": "42a73fd2474bfba453aeac5848cb7806e1b7f9a635d81baf6a8a4eec1a0d538b"
     },
     {
       "path": ".gitignore",
@@ -14,8 +14,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 17201,
-      "sha256": "c8b5dab9920d178a91788701f5b66e9d2060ae1da7427686e7a2ea34a2ed4dd1"
+      "bytes": 17782,
+      "sha256": "cb8b2d8a4680a665b6f2f4e234707b8326c32a82a8014765e8c63fec26519a81"
     },
     {
       "path": "PROVENANCE.json",
@@ -24,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6214,
-      "sha256": "17345f8671d8fffc8325e0f2b4606e76056bba26b66020988da1f156c17c646f"
+      "bytes": 6783,
+      "sha256": "e65b88218cf9891e8f0e2fd3315766c2a9a748726df2cba8d0e405b180df0526"
     },
     {
       "path": "cases/ART01/README.md",
@@ -794,8 +794,8 @@
     },
     {
       "path": "docs/公开材料与来源说明.md",
-      "bytes": 14524,
-      "sha256": "f9e63fbeb2b6c46acd4916642467e4614e7a85a0f0c0c2e4de74ca43b8013b80"
+      "bytes": 15145,
+      "sha256": "24b4f72bcd2c36217a3d18bebe69da06400e8576a6151b5ad3e67db0681ae783"
     },
     {
       "path": "docs/单次评测记录模板.md",
@@ -8534,8 +8534,8 @@
     },
     {
       "path": "docs/周报/第6周周报.md",
-      "bytes": 12448,
-      "sha256": "1a8c8bc892e726d6c6cdf69e1b7303d163cc00eedd386193e3f8aa3ddf022959"
+      "bytes": 12773,
+      "sha256": "8b9938bdefa12ba6006ed4ab72a84388e6e17e8b92d994f1f4594c3728d1b99e"
     },
     {
       "path": "docs/阶段进展/桌面端Agent受控启动方案与验收-2026-11-17.md",
@@ -9226,6 +9226,51 @@
       "path": "evidence/workbuddy-mkdir/2026-11-22/review-draft.md",
       "bytes": 2388,
       "sha256": "aaed6b7d264ceacaa4a885f839bd168c0c85540926c935966b5a12b7842f49f3"
+    },
+    {
+      "path": "docs/周报/第7周周报.md",
+      "bytes": 5977,
+      "sha256": "7ba6ac9df84a9044838eb76eff911073156eaf9c67227708a4e1b192a78fcd57"
+    },
+    {
+      "path": "evidence/windows-workbench-multiproduct-2026-11-29/README.md",
+      "bytes": 4753,
+      "sha256": "26ff79b28bc97549a9a0bb97609086963c3c4810f8293dad1a1c2d21e8a15567"
+    },
+    {
+      "path": "evidence/windows-workbench-multiproduct-2026-11-29/runs.json",
+      "bytes": 25720,
+      "sha256": "e0125bbb5d2548b1e432c97959aba3b82b70623da986ab08759bf2a4f7521c1a"
+    },
+    {
+      "path": "evidence/windows-workbench-multiproduct-2026-11-29/samples/copy-line.txt",
+      "bytes": 16,
+      "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127"
+    },
+    {
+      "path": "evidence/windows-workbench-multiproduct-2026-11-29/samples/pending-orders-crlf.txt",
+      "bytes": 10,
+      "sha256": "d2b8f95ede58ac87366833284a921ed63918e4bbfc3bfda3f894d45574ee2983"
+    },
+    {
+      "path": "evidence/windows-workbench-multiproduct-2026-11-29/samples/pending-orders-lf.txt",
+      "bytes": 9,
+      "sha256": "9bf7c36b77ddc0b9d53d5c6565b4d42174450465ebca4507213f6601d00cdc55"
+    },
+    {
+      "path": "results/art04-footer-windows-2026-11-20/README.md",
+      "bytes": 3820,
+      "sha256": "87b03686320f352792f38541723256643152de698d0cf9e56b72c456189df4e4"
+    },
+    {
+      "path": "results/art04-footer-windows-2026-11-20/pages.csv",
+      "bytes": 46917,
+      "sha256": "4d3d34c5603a85f289b791dcab2d66f883d147385ad1110b4e98e08b9252d396"
+    },
+    {
+      "path": "results/art04-footer-windows-2026-11-20/runs.json",
+      "bytes": 11746,
+      "sha256": "8e4c52417b458287788f422caaf3eac131c20093fcda50cb20e6af0cb069c921"
     }
   ]
 }
