@@ -8386,6 +8386,531 @@
       "original_sha256": "eb6e9dbfdad8dcd0eb0bdad5ec386e465fdef9fadb9bf2d897687505ec04f769",
       "transformation": "合成订单数据，保留产物原字节",
       "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/dsh_checkpoints.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/dsh_checkpoints.py",
+      "original_sha256": "2ffc7063087887fc8f3268d654cda71b2abe86d14073e90bbd72a009f4c7306b",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/guest_desktop_probe.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/guest_desktop_probe.ps1",
+      "original_sha256": "17117322b8f970709e88e0f378286822928079d99e25374deea4d68b71b6c99e",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/inspect_dsh_submission.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/inspect_dsh_submission.py",
+      "original_sha256": "b6c00aa05573a5c2f3a2487e46fb14552abb3f492dd87317562d10122ed25b36",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/inspect_task_native.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/inspect_task_native.py",
+      "original_sha256": "c390274dd393490930b72f50c62c55120fb3f1aa352f2b39bc38b40af81f6545",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/read_dsh_boot_event.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/read_dsh_boot_event.ps1",
+      "original_sha256": "7446fe6682047ca80f3d18c8d217b2c31cefed3821d7c43d4cc06b3fe225d863",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/restore_dsh_baseline.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/restore_dsh_baseline.ps1",
+      "original_sha256": "27e81b76be1e9c12093f52f965411e2487e2c8e97a6568ea2687567ce9a9f8fa",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_dsh_task.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_dsh_task.py",
+      "original_sha256": "30928550e9952af858b300e2077539be5ed8d617d35b091e72a6847f84ff1547",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_dsh_task_stage.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_dsh_task_stage.ps1",
+      "original_sha256": "6b2f2328e99f6e8a503be65a1adabd56bcf5f760a994ea91e4084cdc0bb0cc02",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/task_isolation.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/task_isolation.py",
+      "original_sha256": "f0ad0b2926a9fbf64a5d0cc45816506b2cb4d3bef9a6fc9767271411c47cd9bd",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/task_isolation_environment.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/task_isolation_environment.ps1",
+      "original_sha256": "48925c3a91a24b8160ca206b5ea5e32361149b70ca1dc2f0fd5365c13eac4098",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/task_isolation_probe.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/task_isolation_probe.ps1",
+      "original_sha256": "2cd5d0da78a23a44577cde84864133dcfe4ce099552a515c53810d7d384f0d3c",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/task_restore_evidence.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/task_restore_evidence.py",
+      "original_sha256": "25d5b8bb5cadae7ace931f30d69d5179dd93244d53b6e373aa4358333828b2d7",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_workbuddy_copy_line.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_workbuddy_copy_line.ps1",
+      "original_sha256": "97b0bfc121369fa442e6200a53efb49aa65f9d8e942eb4ab1c199328e90db05a",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_workbuddy_copy_line.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_workbuddy_copy_line.py",
+      "original_sha256": "9a30b8b88c2ed43dcd4b875bcc5f0604158736ee7b40501d81a466ceff4cc414",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_copy_line_ui.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_copy_line_ui.ps1",
+      "original_sha256": "7fa088bdbd2021f12fbf3a68c5c452979809df64f55ce47226ed3617284bd7ad",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_desktop_probe.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_desktop_probe.ps1",
+      "original_sha256": "0dff1dbfc2718e26e58f10f6c80e57eae65a1b4f1d5ac8c35992719a0fd7968d",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_inbound_firewall.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_inbound_firewall.ps1",
+      "original_sha256": "7686de146e5230dfe0367e33cd248c22e658534a69466754c3ba5ea225bcf0e7",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_interactive.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_interactive.ps1",
+      "original_sha256": "700b28ea78cbb1b20eb1cb53ad91805eb6351f0b65f7c4db16eb6ed254c0f18e",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_model_ui.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_model_ui.ps1",
+      "original_sha256": "3747b0ae413a2a53ae047ef1054c172026e31f5f6f90c27214be283d502f8b9c",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_workspace_ui.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_workspace_ui.ps1",
+      "original_sha256": "11de46c875979ca54cfb7e146bda54872a0ac491b87e90891405fc9e61f9c229",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/codex_desktop.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/codex_desktop.ps1",
+      "original_sha256": "479f4dfeed5a830a0369ed404c92c1f1142a5790b3872f7541ea93ae5f70a970",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/codex_host.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/codex_host.ps1",
+      "original_sha256": "0a5f96804e6f32ee0f5c6b91d4628ccfb869654600e552744e6b1a644c02e955",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/codex_native_events.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/codex_native_events.ps1",
+      "original_sha256": "a40df5982680d049b0d2f33dc576b8eb63d706401faa8e75700cd549f1f8bd79",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/codex_task_ui.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/codex_task_ui.ps1",
+      "original_sha256": "1485549aceb1516a2436813dab19e8c9e97880b1e4a427a649b8ce351d6b3ca0",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_codex_task.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_codex_task.py",
+      "original_sha256": "0f54adf4db3aada3d9d138a75ce6085ba0c6b8b144d766d2401eaa573e611987",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/doubao_desktop.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/doubao_desktop.ps1",
+      "original_sha256": "09e4d769ffde743de647af324c0b174894950539cd27a112dcb6d83178d07fc9",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/doubao_desktop_setup.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/doubao_desktop_setup.ps1",
+      "original_sha256": "3e287acf39ef190b975be6a55d411f581c137c471dce4592246818763b438a19",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/doubao_host.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/doubao_host.ps1",
+      "original_sha256": "9f0e183e7e32a4a4e8872240c20aceb5a115aa5d0047fb7dd6cf646f9f533957",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/doubao_recovery.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/doubao_recovery.ps1",
+      "original_sha256": "85a17e8129717e01a962ffb16ee71ab6cdbd440995b5b8df7c578398c60ad6a0",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_doubao_task.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_doubao_task.py",
+      "original_sha256": "292b597eecaab87950349593e49c1264eab4cf9a4cd56841cc1853a6f0f2a214",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/run_yuanbao_task.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/run_yuanbao_task.py",
+      "original_sha256": "5780916adefbf250029273fdce744748f6ec004ec0ed512ba4fd7e018de1d53e",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_checkpoints.json",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/yuanbao_checkpoints.json",
+      "original_sha256": "f00b5203a4e30275b9496842f57385d89cb88b1b73fe698e00c607e8de12a406",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_desktop.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/yuanbao_desktop.ps1",
+      "original_sha256": "2e271a3a1c82807c9c2c6f4e380b9d7cf3d22b6d6f744f92ec73a8b33a1ad6a6",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_host.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/yuanbao_host.ps1",
+      "original_sha256": "1dcbfce5df7b04be3e9a19e6fbb63e9cdbab4cf29ce7a3b0ce78dd4ac8516dbd",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_run_settings.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/yuanbao_run_settings.ps1",
+      "original_sha256": "6f86dabd38024f1ac0c55dadb6e4b20ac54466ebfbc0ae11a6cb4c4918bde6fb",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_task_ui.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/yuanbao_task_ui.ps1",
+      "original_sha256": "f195ebedaa7723de4396cf12d899278b4581341d4241e7b1001acb88584f2158",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/attempt_completion.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/attempt_completion.py",
+      "original_sha256": "dcbebdd40b78d15b285d5ee0e5b3bf04853d226fc5a897a4ccd82f65f88903bc",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/attempt_ledger.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/attempt_ledger.py",
+      "original_sha256": "85f7c9092459f0f4653556b04232808aa20a907c0d29a33ec80eb8d293d82441",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/harness_guest_credential.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/harness_guest_credential.ps1",
+      "original_sha256": "65e10aaeaebd5e513a0f9b4796b90b1a7226ca8e489748bda813cad87baa33d2",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/host_powershell.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/host_powershell.py",
+      "original_sha256": "3a1bda11a7e0a36cfd7bce1cd3ee7599f17a490d128bfeead236f97979ceff50",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/startup_lock.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/startup_lock.py",
+      "original_sha256": "a190724c66d1cfeec7553bdadd0698c8508af8711b05565aaf88c7b92098960a",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/submission_permit.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/submission_permit.py",
+      "original_sha256": "12f407fd778040b207dc06a0f38859977bf71051b005350b06ccf285a91ccca9",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/task_request.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/task_request.py",
+      "original_sha256": "b39c6532428f580b214afe53d7ae428fff64fca915261aeff3f37bb28b36cfa4",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/gate/windows/workbuddy_workspace_files.ps1",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，gate/windows/workbuddy_workspace_files.ps1",
+      "original_sha256": "dfcc13fbafd37b24c68ffd79099854c2d12747228c39a24e60583089cb29a253",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/tasks/copy-line-v1/input/sample.txt",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，tasks/copy-line-v1/input/sample.txt",
+      "original_sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/tasks/copy-line-v1/task.json",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，tasks/copy-line-v1/task.json",
+      "original_sha256": "57d00ec582bbb090a3b0ad395abd59ae0a9acdd049d199e325ca5e80c7314444",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/tasks/split-orders-v1/input/orders.txt",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，tasks/split-orders-v1/input/orders.txt",
+      "original_sha256": "4297d5b323dbb0da2803138db335c67d9ed9d9f812df6ba4fbdd8655e1f8cb78",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/tasks/split-orders-v1/task.json",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，tasks/split-orders-v1/task.json",
+      "original_sha256": "7be5aebe53a46beaeb5666ef4b0683ce87334375a88789718f207f041dbc48ce",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/desktop_diagnostics.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/desktop_diagnostics.py",
+      "original_sha256": "3b6f4e4d22f812f9930b411be20dd63f3520438fb39c38f59d91a495e98946d2",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/history.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/history.py",
+      "original_sha256": "84ce3c8ea0ed06a23a3b4e1d145d8fb6c8fe8c93b9c0599a696e61caec2913db",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/launch_workbench.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/launch_workbench.py",
+      "original_sha256": "57d21f9282f210d78053cce71df4ec12ba5fc41bd8472ab331e297815b379c1f",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/runner.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/runner.py",
+      "original_sha256": "335758d481a132beb11ff9c89c3e508f0c50124e33cd4d8fb6723ad5aeabc813",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/store.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/store.py",
+      "original_sha256": "8999354c66a3504a470579e15b580841f3112eb64f2ad5827a4b2c71fa1415a6",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/web/app.js",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/web/app.js",
+      "original_sha256": "525466543fac608c18777cbbfb05603c69f55763b3de28dfb419eb69022147b8",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/web/index.html",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/web/index.html",
+      "original_sha256": "222276841980e69a800e1e15b914a56672570497963f5fbe7a190d6c28a49f2a",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/web/style.css",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/web/style.css",
+      "original_sha256": "998335d3358be90b1e99ada15ca8328babd0770343bea1f4b0db26722c342386",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/workbench.py",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/workbench.py",
+      "original_sha256": "9427e7f4a3a61d8b36c1a3e1b923891887902dbe7a90cb84220e9e5809418666",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/示例题库/A/input/sample.txt",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/示例题库/A/input/sample.txt",
+      "original_sha256": "9d61ee49b19e7eee61ddc51e8601aff7efb2f6cfb3f9cca41b872a268ea9a7cd",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/示例题库/A/task.json",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/示例题库/A/task.json",
+      "original_sha256": "ee6737afd47f2eeb612f1fcca698869f1d5b6d9277baeca2295314fe852028fe",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/示例题库/B/input/sample.txt",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/示例题库/B/input/sample.txt",
+      "original_sha256": "2d15b61803a160c169fdadd8f62a5a7ad96e39b822eae3e8bd440b164d0d6719",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/示例题库/B/task.json",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/示例题库/B/task.json",
+      "original_sha256": "1aa030fb09c8bbe04834c2f6837be3cf83dcdc250c8ef3e6d626e323d6a83737",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/示例题库/C/input/sample.txt",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/示例题库/C/input/sample.txt",
+      "original_sha256": "ddb4cec0482f8631042a34e7609f04587c8e0b3460dba935c9955ccb58c886df",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/runner-src/工作台/示例题库/C/task.json",
+      "original_source": "Issue #7 第一个 P0 本地运行器源码，工作台/示例题库/C/task.json",
+      "original_sha256": "b7672295387e26d35ed4f0a0d98606bfb78dcac551d0e5f85a728deb97ab8e07",
+      "transformation": "保留源码字节或以配置占位符替换本机绑定，具体指纹见运行器清单",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/README.md",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，配置与运行器版本.md",
+      "original_sha256": "780b6f8974b7dd68aa253ffe66deb26413d925c59c13cde33448be3011398f06",
+      "transformation": "补充 GitHub 仓库相对链接",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/README.md",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，验收报告.md",
+      "original_sha256": "b72e56a7e587d2d17e09530e8120f31227976863193204823c2760690a3fea56",
+      "transformation": "补充 GitHub 仓库相对链接",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/配置.example.json",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，配置.example.json",
+      "original_sha256": "9b0b3d14eaeaa0dbfeaab2a935b5189648b1f57935f52d42008f051162ff1fa0",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/运行器指纹.json",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，运行器指纹.json",
+      "original_sha256": "b085ce95177a12caa6d9908857be8a26611b3bc459330040b0e3eb0b7274694c",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "tools/windows-workbench-multiproduct/启动.py",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，启动.py",
+      "original_sha256": "8cc42a42206c096a0b9d701086a09a8d15ff4211a1d138419eb1e901a9f40492",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/场次与证据摘录.json",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，场次与证据摘录.json",
+      "original_sha256": "2dcb752039e05c2e38929a78c598e2bd6a5abe116692908113a4bbf46b61e851",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/全尝试表.md",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，全尝试表.md",
+      "original_sha256": "b3967644997ada1eaf77dbe5f848d699d64ce7d18e001d26f67e1ccb241555e7",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/产物样例/wb-0d673dcf7abb43d4a5995627-pending.txt",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，wb-0d673dcf7abb43d4a5995627-pending.txt",
+      "original_sha256": "945ab4090f97aa1b18c146c888538cc4b4b4b102148cb0b5d8c8ca2d5e364341",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/产物样例/wb-0d673dcf7abb43d4a5995627-shipped.txt",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，wb-0d673dcf7abb43d4a5995627-shipped.txt",
+      "original_sha256": "eb6e9dbfdad8dcd0eb0bdad5ec386e465fdef9fadb9bf2d897687505ec04f769",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/产物样例/wb-5fcc8db59183414f9c41e1ec-result.txt",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，wb-5fcc8db59183414f9c41e1ec-result.txt",
+      "original_sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/产物样例/yb-126120100000000000000101-result.txt",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，yb-126120100000000000000101-result.txt",
+      "original_sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p0-2026-12-01/产物样例/yb-697817fbd66d4e9f837e06fb-result.txt",
+      "original_source": "Issue #7 第一个 P0 本地公开材料，yb-697817fbd66d4e9f837e06fb-result.txt",
+      "original_sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+      "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
+      "byte_identical_to_original": true
     }
   ],
   "authored_batches": [
@@ -8428,6 +8953,15 @@
       "scope": "三场已有元宝产品运行与两条接口预检摘录。按场次保留原件指纹，替换会话标识并省略本机路径与原始日志。",
       "public_excerpt": "evidence/windows-workbench-queue-2026-12-01/runs.json",
       "new_product_runs_from_export": 0,
+      "formal_comparison_eligible": false
+    },
+    {
+      "date": "2026-12-01",
+      "scope_id": "windows-issue7-p0-2026-12-01",
+      "scope": "Issue #7 第一个 P0。公开可替换配置、五款运行器源码指纹及元宝原场恢复摘录。",
+      "public_excerpt": "evidence/windows-issue7-p0-2026-12-01/场次与证据摘录.json",
+      "new_product_runs_from_export": 0,
+      "new_product_runs_documented": 1,
       "formal_comparison_eligible": false
     }
   ]

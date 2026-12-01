@@ -1,0 +1,59 @@
+{
+  "example": true,
+  "control_root": "D:\\HarnessDemo\\Control",
+  "dsh": {
+    "vm_name": "Demo-dsh-VM",
+    "vm_id": "20000000-0000-4000-8000-000000000001",
+    "user": "dsh_tester",
+    "share_drive": "D:",
+    "checkpoint_1_name": "Demo-DSH-v2",
+    "checkpoint_1_id": "10000000-0000-4000-8000-000000000011",
+    "checkpoint_2_name": "Demo-DSH-v3",
+    "checkpoint_2_id": "10000000-0000-4000-8000-000000000012"
+  },
+  "workbuddy": {
+    "vm_name": "Demo-workbuddy-VM",
+    "vm_id": "20000000-0000-4000-8000-000000000002",
+    "user": "workbuddy_tester",
+    "computer": "DEMO-WORKBUDD",
+    "vm_path": "D:\\HarnessDemo\\VMs\\Demo-workbuddy-VM",
+    "baseline_directory": "DEMO-WORKBUDDY",
+    "default_model": "deepseek-v4.1-flash",
+    "executable": "C:\\Users\\workbuddy_tester\\AppData\\Local\\Programs\\Example\\WorkBuddy.exe",
+    "checkpoint_1_name": "Demo-WorkBuddy-v1",
+    "checkpoint_1_id": "10000000-0000-4000-8000-000000000021"
+  },
+  "codex": {
+    "vm_name": "Demo-codex-VM",
+    "vm_id": "20000000-0000-4000-8000-000000000003",
+    "user": "codex_tester",
+    "computer": "DEMO-CODEX",
+    "disk_path": "D:\\HarnessDemo\\VMs\\Demo-codex-VM\\Disks",
+    "checkpoint_1_name": "Demo-Codex-v1",
+    "checkpoint_1_id": "10000000-0000-4000-8000-000000000031",
+    "checkpoint_2_name": "Demo-Codex-v2",
+    "checkpoint_2_id": "10000000-0000-4000-8000-000000000032",
+    "checkpoint_3_name": "Demo-Codex-Autologon",
+    "checkpoint_3_id": "10000000-0000-4000-8000-000000000033"
+  },
+  "doubao": {
+    "vm_name": "Demo-doubao-VM",
+    "vm_id": "20000000-0000-4000-8000-000000000004",
+    "user": "doubao_tester",
+    "computer": "DEMO-DOUBAO",
+    "disk_path": "D:\\HarnessDemo\\VMs\\Demo-doubao-VM\\Disks",
+    "checkpoint_1_name": "Demo-Doubao-v2",
+    "checkpoint_1_id": "10000000-0000-4000-8000-000000000041"
+  },
+  "yuanbao": {
+    "vm_name": "Demo-yuanbao-VM",
+    "vm_id": "20000000-0000-4000-8000-000000000005",
+    "user": "yuanbao_tester",
+    "computer": "DEMO-YUANBAO",
+    "disk_path": "D:\\HarnessDemo\\VMs\\Demo-yuanbao-VM\\Disks",
+    "checkpoint_1_name": "Demo-Yuanbao-v1",
+    "checkpoint_1_id": "10000000-0000-4000-8000-000000000051",
+    "checkpoint_2_name": "Demo-Yuanbao-v2",
+    "checkpoint_2_id": "10000000-0000-4000-8000-000000000052"
+  }
+}

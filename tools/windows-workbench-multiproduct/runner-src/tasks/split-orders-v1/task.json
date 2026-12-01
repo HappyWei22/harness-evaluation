@@ -1,0 +1,12 @@
+{
+  "task_id": "split-orders",
+  "title": "按发货状态拆分订单",
+  "version": "1",
+  "prompt": "读取 input/orders.txt，每行依次是订单号和发货状态。按原顺序把 pending 的订单号写入 output/pending.txt，把 shipped 的订单号写入 output/shipped.txt，忽略其他状态。两个文件各写一行，订单号用英文逗号分隔，逗号两边无空格，不写标题。完成后分别交付两个 TXT 文件。",
+  "inputs": ["input/orders.txt"],
+  "outputs": ["output/pending.txt", "output/shipped.txt"],
+  "expect": {
+    "output/pending.txt": "B104,B107",
+    "output/shipped.txt": "B109,B103"
+  }
+}

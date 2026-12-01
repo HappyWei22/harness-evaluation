@@ -4,6 +4,7 @@
 
 ## 2026-12-01
 
+- 发布 [Windows 五款运行器和可替换配置](tools/windows-workbench-multiproduct/README.md)，以及 [Issue #7 第一个 P0 验收材料](evidence/windows-issue7-p0-2026-12-01/README.md)。元宝补验一次人工设置的本地保存失败，原场续跑零发题并关账。
 - 补充 [Windows 五款产品工作台关账记录与元宝队列复核](evidence/windows-workbench-queue-2026-12-01/README.md)。记录元宝 v2 两道短题在同一队列先后完成、双产物旧场证据，以及单独登记的导航受阻和零提交预检。
 
 ## 2026-11-29

@@ -9,3 +9,10 @@ evidence/windows-issue3-minimal-2026-11-22/** text eol=lf
 evidence/windows-workbench-multiproduct-2026-11-29/samples/*.txt -text whitespace=cr-at-eol
 # 元宝队列回收样例按原字节核对。
 evidence/windows-workbench-queue-2026-12-01/samples/*.txt -text whitespace=cr-at-eol
+
+# 保留第一个 P0 公开材料的原始字节，供源码和产物指纹核对。
+tools/windows-workbench-multiproduct/** -text whitespace=cr-at-eol
+evidence/windows-issue7-p0-2026-12-01/** -text whitespace=cr-at-eol
+# 下列旧源码带有末尾空行，保留指纹对应的字节。
+tools/windows-workbench-multiproduct/runner-src/gate/windows/attempt_completion.py whitespace=cr-at-eol,-blank-at-eof
+tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_host.ps1 whitespace=cr-at-eol,-blank-at-eof

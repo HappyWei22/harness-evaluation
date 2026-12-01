@@ -6,6 +6,7 @@
 
 | 成果 | 已验证的范围 | 入口 |
 | --- | --- | --- |
+| **Issue #7 第一个 P0** | 五款 Windows 运行器的配置和源码版本已公开。元宝正常流程与首次保存失败后的原场恢复均有实跑证据，所列场次各发题一次。 | [运行器与换机配置](tools/windows-workbench-multiproduct/README.md) · [验收报告与全尝试表](evidence/windows-issue7-p0-2026-12-01/README.md) |
 | **Windows 五款产品工作台实机验收** | DSH、WorkBuddy、Codex、豆包工作与元宝均有工作台实机关账记录。元宝 v2 同一队列的两道短题已先后完成。 | [五款产品与元宝队列证据](evidence/windows-workbench-queue-2026-12-01/README.md) · [早期实机记录与样例](evidence/windows-workbench-multiproduct-2026-11-29/README.md) |
 | **Windows DSH 页脚对照** | ART04「三文件修订与多轮交付」完成四场串行对照。两个明确写出修改范围的条件均为 112/112 页正确，两个未明示范围的条件均为 0/112。 | [四场结果与逐页摘录](results/art04-footer-windows-2026-11-20/README.md) |
 | **Windows DSH 自动化评测工作台** | 公开版提供 DSH 实机入口和队列模拟演示。工作台支持批量入队、上一场关账后接续、日志和产物查看。 | [工作台与截图](tools/windows-workbench/README.md) · [Windows 单题运行器](tools/windows-single-task/README.md) |
