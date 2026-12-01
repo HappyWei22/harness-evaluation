@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "scope": "本公开包实际文件指纹，排除本清单自身。",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 702,
-      "sha256": "42a73fd2474bfba453aeac5848cb7806e1b7f9a635d81baf6a8a4eec1a0d538b"
+      "bytes": 835,
+      "sha256": "35630bbb457765825c1bb4399d053e1c6fd35cc1d17a748ac9c4bcc10ec90dad"
     },
     {
       "path": ".gitignore",
@@ -14,18 +14,18 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 17782,
-      "sha256": "cb8b2d8a4680a665b6f2f4e234707b8326c32a82a8014765e8c63fec26519a81"
+      "bytes": 18066,
+      "sha256": "303860690b2af9dc8c1c072b2055c3c4fe218e7214aca770dbc7f17c31322db2"
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 647340,
-      "sha256": "5f182cb400188d4541c8ed4e71c38d69d04b58c1611eced652abc42f72574a12"
+      "bytes": 648513,
+      "sha256": "4960d6f425cb9c7b786a52ca7bbc8514ca191bc766286c4e62c26875146ed1ae"
     },
     {
       "path": "README.md",
-      "bytes": 6783,
-      "sha256": "e65b88218cf9891e8f0e2fd3315766c2a9a748726df2cba8d0e405b180df0526"
+      "bytes": 6883,
+      "sha256": "1fdb4d14f83181108cb8ff8fac24c6e3a83c608183ff15233e38c4fdd16ab4e9"
     },
     {
       "path": "cases/ART01/README.md",
@@ -9271,6 +9271,26 @@
       "path": "results/art04-footer-windows-2026-11-20/runs.json",
       "bytes": 11746,
       "sha256": "8e4c52417b458287788f422caaf3eac131c20093fcda50cb20e6af0cb069c921"
+    },
+    {
+      "path": "evidence/windows-workbench-queue-2026-12-01/README.md",
+      "bytes": 3851,
+      "sha256": "82ea8c1fc219041f4d7941accb28258515f5e54376f8299feeff1fa3a961738d"
+    },
+    {
+      "path": "evidence/windows-workbench-queue-2026-12-01/runs.json",
+      "bytes": 19903,
+      "sha256": "ceb2731890801deca5214e43afd44642b6df63623f80f46ad1c615a1f15bebb9"
+    },
+    {
+      "path": "evidence/windows-workbench-queue-2026-12-01/samples/split-orders-pending.txt",
+      "bytes": 10,
+      "sha256": "945ab4090f97aa1b18c146c888538cc4b4b4b102148cb0b5d8c8ca2d5e364341"
+    },
+    {
+      "path": "evidence/windows-workbench-queue-2026-12-01/samples/split-orders-shipped.txt",
+      "bytes": 10,
+      "sha256": "eb6e9dbfdad8dcd0eb0bdad5ec386e465fdef9fadb9bf2d897687505ec04f769"
     }
   ]
 }

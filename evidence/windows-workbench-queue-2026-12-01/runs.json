@@ -1,0 +1,640 @@
+{
+  "timezone": "UTC+08:00",
+  "scope": "选录的已有关账实跑与接口预检，覆盖对应短题通道",
+  "queue_batch": {
+    "run_ids": [
+      "wb-5fcc8db59183414f9c41e1ec",
+      "wb-dd4c572626f14f70b87bfe38"
+    ],
+    "first_closed_before_second_claimed": true
+  },
+  "product_runs": [
+    {
+      "run_id": "wb-5fcc8db59183414f9c41e1ec",
+      "activity": "产品运行",
+      "entry_point": "工作台",
+      "task": {
+        "id": "copy-line",
+        "title": "复制一行",
+        "version": "1"
+      },
+      "product": "元宝",
+      "product_version": "2.95.1.611",
+      "checkpoint": "Yuanbao-Win11-Base-v2",
+      "model": "Hy4",
+      "thinking_mode": "专家模式",
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，证据覆盖界面操作和宿主机回执"
+      },
+      "permissions": "虚拟机本地测试账号与元宝附件界面",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-12-01T00:29:16.8232253+08:00",
+        "finished_at": "2026-12-01T00:31:26.1008701+08:00",
+        "queue_claimed_at": "2026-11-30T16:29:16.331026+00:00",
+        "ledger_closed_at": "2026-11-30T16:31:26.573820+00:00"
+      },
+      "evidence_level": [
+        "E2 界面观察和宿主机回执",
+        "E1 回收文件与内容核验"
+      ],
+      "verdict": "通过并关账",
+      "product_submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "restored_state": "Off",
+      "ledger_closed": true,
+      "navigation_clicks": 2,
+      "navigation": [
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 785,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 1839,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 688,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 1696,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 2657,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 646,
+          "state": "unknown",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 1603,
+          "state": "blank_welcome",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 2585,
+          "state": "blank_welcome",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 3510,
+          "state": "blank_welcome",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        }
+      ],
+      "outputs": [
+        {
+          "path": "output/result.txt",
+          "sample": "../windows-workbench-multiproduct-2026-11-29/samples/copy-line.txt",
+          "bytes": 16,
+          "sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
+          "matches_expect": true
+        }
+      ],
+      "source_sha256": {
+        "request.json": "934af74524cd02c492224cb480342f7d2a587d708f39ce3155b625587e24fedb",
+        "host-report.json": "eb7e3f8f191aa6f2ba6dbd2a3e5abc876ee62df3b35a03bcefaf4167159607a3",
+        "desktop-result.json": "72b8f3a1d5885a6dc8cdc08b4ada9c1ecfb9ca32e2fe8d608d670a54cdce23b1",
+        "result-check.json": "5d9ab5beada9b912df52e35d92ffd74b1b2d073ba8bd569db734936356f8a655",
+        "ledger-result.json": "642dbc0aa3cf7770fe090e07ba7a39cb67b7eca9ddddb9c08c5cc91973e37b1d"
+      }
+    },
+    {
+      "run_id": "wb-dd4c572626f14f70b87bfe38",
+      "activity": "产品运行",
+      "entry_point": "工作台",
+      "task": {
+        "id": "queue-pending-orders",
+        "title": "提取待发货订单",
+        "version": "1"
+      },
+      "product": "元宝",
+      "product_version": "2.95.1.611",
+      "checkpoint": "Yuanbao-Win11-Base-v2",
+      "model": "Hy4",
+      "thinking_mode": "专家模式",
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，证据覆盖界面操作和宿主机回执"
+      },
+      "permissions": "虚拟机本地测试账号与元宝附件界面",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-12-01T00:31:28.7909159+08:00",
+        "finished_at": "2026-12-01T00:33:26.2024338+08:00",
+        "queue_claimed_at": "2026-11-30T16:31:28.364512+00:00",
+        "ledger_closed_at": "2026-11-30T16:33:26.891917+00:00"
+      },
+      "evidence_level": [
+        "E2 界面观察和宿主机回执",
+        "E1 回收文件与内容核验"
+      ],
+      "verdict": "通过并关账",
+      "product_submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "restored_state": "Off",
+      "ledger_closed": true,
+      "navigation_clicks": 3,
+      "navigation": [
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 850,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 1891,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 677,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 1668,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 2680,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 627,
+          "state": "history",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 1644,
+          "state": "history",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 2645,
+          "state": "history",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 3,
+          "elapsed_ms": 731,
+          "state": "blank_welcome",
+          "session": "session-4",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "after_click",
+          "click": 3,
+          "elapsed_ms": 1643,
+          "state": "blank_welcome",
+          "session": "session-4",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "after_click",
+          "click": 3,
+          "elapsed_ms": 2632,
+          "state": "blank_welcome",
+          "session": "session-4",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        }
+      ],
+      "outputs": [
+        {
+          "path": "output/pending.txt",
+          "sample": "../windows-workbench-multiproduct-2026-11-29/samples/pending-orders-crlf.txt",
+          "bytes": 10,
+          "sha256": "d2b8f95ede58ac87366833284a921ed63918e4bbfc3bfda3f894d45574ee2983",
+          "matches_expect": true
+        }
+      ],
+      "source_sha256": {
+        "request.json": "f677a3d2574bef1249e1f9eb84ceb28b13a7b8161858c7d9953fb3e600a8ec21",
+        "host-report.json": "0b49ef679ded96445edbc7fa8660496732b462ee5da003c8b0309cb04a4c3411",
+        "desktop-result.json": "47e8b6167571ad7faf2ec99fea1df771eb5a5c496b5c09147fe67a994b2fcd9d",
+        "result-check.json": "d9e34c3d80f5c88ff576ac0bb8492cd0aee0146d932c8115f0dca25c52075326",
+        "ledger-result.json": "390aff8b0284028c901fdca32c270b896e237641220ffd30bdeac03a80bca8fa"
+      }
+    },
+    {
+      "run_id": "wb-e852588e429949fca83a8f21",
+      "activity": "产品运行",
+      "entry_point": "工作台",
+      "task": {
+        "id": "split-orders",
+        "title": "按发货状态拆分订单",
+        "version": "1"
+      },
+      "product": "元宝",
+      "product_version": "2.95.1.611",
+      "checkpoint": "Yuanbao-Win11-Base-v2",
+      "model": "Hy4",
+      "thinking_mode": "专家模式",
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，证据覆盖界面操作和宿主机回执"
+      },
+      "permissions": "虚拟机本地测试账号与元宝附件界面",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-11-30T23:53:35.5628669+08:00",
+        "finished_at": "2026-11-30T23:55:43.7588256+08:00",
+        "queue_claimed_at": "2026-11-30T15:53:35.144807+00:00",
+        "ledger_closed_at": "2026-11-30T15:55:44.064520+00:00"
+      },
+      "evidence_level": [
+        "E2 界面观察和宿主机回执",
+        "E1 回收文件与内容核验"
+      ],
+      "verdict": "通过并关账",
+      "product_submissions": 1,
+      "accepted": true,
+      "terminal_observed": true,
+      "archived": true,
+      "clean_restore": true,
+      "restored_state": "Off",
+      "ledger_closed": true,
+      "navigation_clicks": 0,
+      "navigation": [
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 819,
+          "state": "blank_welcome",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 1772,
+          "state": "blank_welcome",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 2728,
+          "state": "blank_welcome",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        }
+      ],
+      "outputs": [
+        {
+          "path": "output/pending.txt",
+          "sample": "samples/split-orders-pending.txt",
+          "bytes": 10,
+          "sha256": "945ab4090f97aa1b18c146c888538cc4b4b4b102148cb0b5d8c8ca2d5e364341",
+          "matches_expect": true
+        },
+        {
+          "path": "output/shipped.txt",
+          "sample": "samples/split-orders-shipped.txt",
+          "bytes": 10,
+          "sha256": "eb6e9dbfdad8dcd0eb0bdad5ec386e465fdef9fadb9bf2d897687505ec04f769",
+          "matches_expect": true
+        }
+      ],
+      "source_sha256": {
+        "request.json": "5fd87f96e0cb13db14846c0a2cd1a287addac98c0f5aace3cafa882a582a05be",
+        "host-report.json": "3b15ff644e20624ccb7fb6fe2c4e4a0196ed2f7a8b441ef126519096b52cb2f8",
+        "desktop-result.json": "14890ae8f8df40b736a1d6b88b8eb7fb7fcc8f448187ce0c869a19b600698cd1",
+        "result-check.json": "da280fc044f519fcffcc26fef0e935f5088f463875ae3450b8c18b49563841dc",
+        "ledger-result.json": "fc1ad8c4fa94245f339932e4793d0d108b589e16197cced6bf45124f4b693b16"
+      }
+    }
+  ],
+  "interface_preflights": [
+    {
+      "run_id": "wb-69e12b432d9641c9a0a6504f",
+      "activity": "接口预检",
+      "entry_point": "工作台",
+      "task": {
+        "id": "split-orders",
+        "title": "按发货状态拆分订单",
+        "version": "1"
+      },
+      "product": "元宝",
+      "product_version": "2.95.1.611",
+      "checkpoint": "Yuanbao-Win11-Base-v2",
+      "model": null,
+      "thinking_mode": null,
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，证据覆盖界面操作和宿主机回执"
+      },
+      "permissions": "虚拟机本地测试账号与元宝附件界面",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-12-01T00:07:34.5788969+08:00",
+        "finished_at": "2026-12-01T00:08:37.0016990+08:00",
+        "queue_claimed_at": "2026-11-30T16:07:34.158553+00:00"
+      },
+      "evidence_level": [
+        "E2 界面观察和宿主机回执"
+      ],
+      "verdict": "发题前暂停",
+      "product_submissions": 0,
+      "accepted": false,
+      "terminal_observed": false,
+      "archived": false,
+      "clean_restore": true,
+      "restored_state": "Off",
+      "ledger_closed": false,
+      "navigation_clicks": 1,
+      "navigation": [
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 862,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 712,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        }
+      ],
+      "outputs": [],
+      "source_sha256": {
+        "request.json": "a1d9f87fd95a8e9e05b4528d926a292924127f9c4ebe043c9cd63c1bd116544f",
+        "host-report.json": "45b69d63fc48b3cdef76fbd5e285cb177eb6e4d31b901e0a9225f3a2171aac1d",
+        "desktop-result.json": "5aa8074c24adb3befe9f9a938d15e08befad04ba540d5f12643940924755fd06",
+        "runner-error.json": "350625d2b55270c3c0d419c6b99693ca8288f7bf7672a478426b60e3633be4ce"
+      },
+      "stop_reason": "点击新建对话后进入另一条历史会话"
+    },
+    {
+      "run_id": "yb-900176d90ac3d4709bbc158a",
+      "activity": "接口预检",
+      "entry_point": "单题运行器零提交模式",
+      "task": {
+        "id": "split-orders",
+        "title": "按发货状态拆分订单",
+        "version": "1"
+      },
+      "product": "元宝",
+      "product_version": "2.95.1.611",
+      "checkpoint": "Yuanbao-Win11-Base-v2",
+      "model": "Hy4",
+      "thinking_mode": "专家模式",
+      "tools": {
+        "harness": [
+          "Hyper-V",
+          "PowerShell Direct",
+          "Windows UI Automation"
+        ],
+        "product": "未知，证据覆盖界面操作和宿主机回执"
+      },
+      "permissions": "虚拟机本地测试账号与元宝附件界面",
+      "skills": "未知，未取得原生技能配置",
+      "time": {
+        "started_at": "2026-12-01T00:22:49.9003618+08:00",
+        "finished_at": "2026-12-01T00:24:10.1527661+08:00"
+      },
+      "evidence_level": [
+        "E2 界面观察和宿主机回执"
+      ],
+      "verdict": "零提交预检通过",
+      "product_submissions": 0,
+      "accepted": false,
+      "terminal_observed": false,
+      "archived": false,
+      "clean_restore": true,
+      "restored_state": "Off",
+      "ledger_closed": false,
+      "navigation_clicks": 2,
+      "navigation": [
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 868,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "initial",
+          "click": 0,
+          "elapsed_ms": 1937,
+          "state": "history",
+          "session": "session-1",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 691,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 1698,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 1,
+          "elapsed_ms": 2683,
+          "state": "history",
+          "session": "session-2",
+          "user_messages": 0,
+          "assistant_messages": 1,
+          "welcome_matches": 0
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 714,
+          "state": "blank_welcome",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 1678,
+          "state": "blank_welcome",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        },
+        {
+          "phase": "after_click",
+          "click": 2,
+          "elapsed_ms": 2717,
+          "state": "blank_welcome",
+          "session": "session-3",
+          "user_messages": 0,
+          "assistant_messages": 0,
+          "welcome_matches": 1
+        }
+      ],
+      "outputs": [],
+      "source_sha256": {
+        "request.json": "be8d32430d6aaaad9fef8e4a175f255e2e814475776bfb522adddd3966c4df5b",
+        "host-report.json": "daac9810982549bf84f8f9115727393f71f3676e81a11fdfbe189c86ee5a3fc4",
+        "desktop-result.json": "e148188dff106188b305cc6b37aeca353cbe2387580e6964952cf31593a88aec",
+        "dispatch-ready.json": "d935976435117e45739ce10fcb2bdfd836afad0b4d277b40d200950b0f20253b"
+      }
+    }
+  ]
+}

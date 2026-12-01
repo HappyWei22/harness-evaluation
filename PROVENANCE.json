@@ -8372,6 +8372,20 @@
       "original_sha256": "7f8b6cd2af4cb4098e035133986105af6c7853856b1abc5086d173f3b758332b",
       "transformation": "原样保存既有离线页脚版本观察程序",
       "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-workbench-queue-2026-12-01/samples/split-orders-pending.txt",
+      "original_source": "元宝原场宿主机回收文件",
+      "original_sha256": "945ab4090f97aa1b18c146c888538cc4b4b4b102148cb0b5d8c8ca2d5e364341",
+      "transformation": "合成订单数据，保留产物原字节",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-workbench-queue-2026-12-01/samples/split-orders-shipped.txt",
+      "original_source": "元宝原场宿主机回收文件",
+      "original_sha256": "eb6e9dbfdad8dcd0eb0bdad5ec386e465fdef9fadb9bf2d897687505ec04f769",
+      "transformation": "合成订单数据，保留产物原字节",
+      "byte_identical_to_original": true
     }
   ],
   "authored_batches": [
@@ -8406,6 +8420,14 @@
       "scope": "实验问题、A/B 设计、结论、四次观察与逐页复算。完整会话和 Office 文件本地留存。",
       "new_product_runs_from_export": 0,
       "exploratory_runs_documented": 4,
+      "formal_comparison_eligible": false
+    },
+    {
+      "date": "2026-12-01",
+      "scope_id": "windows-workbench-queue-2026-12-01",
+      "scope": "三场已有元宝产品运行与两条接口预检摘录。按场次保留原件指纹，替换会话标识并省略本机路径与原始日志。",
+      "public_excerpt": "evidence/windows-workbench-queue-2026-12-01/runs.json",
+      "new_product_runs_from_export": 0,
       "formal_comparison_eligible": false
     }
   ]
