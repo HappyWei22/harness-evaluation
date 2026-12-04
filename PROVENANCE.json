@@ -8911,6 +8911,34 @@
       "original_sha256": "f43e45bdbdfb122598953e76c387da1df0c3d526e3594175fd7849ba128f3127",
       "transformation": "保留已审阅公开材料的原字节，回执来源见场次摘录",
       "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/README.md",
+      "original_source": "Issue #7 P1 本地汇总与脱敏公开材料",
+      "original_sha256": "6b4336b05dbbe7e4341e65bec3c94a13e6e167704da3a790250cf4334174fff9",
+      "transformation": "整理公开稿并添加仓库链接",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/全尝试摘要.md",
+      "original_source": "Issue #7 P1 本地汇总与脱敏公开材料",
+      "original_sha256": "65e8c26d33cf1dc4db0039071d775d7ab5f1b3f7d05fd50c1281b1546b0e3912",
+      "transformation": "沿用脱敏摘要原字节",
+      "byte_identical_to_original": true
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/全尝试摘要.json",
+      "original_source": "Issue #7 P1 本地汇总与脱敏公开材料",
+      "original_sha256": "a3558b89f7332f10fa8885d08878ae1ef255fc6c96314daf36c47dff24f007f1",
+      "transformation": "保留公开编号、活动类型和发题增量等允许字段",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/预注册与离线验收.md",
+      "original_source": "Issue #7 P1 本地汇总与脱敏公开材料",
+      "original_sha256": "1a0164685702abe25d36692d293c432f5271c3863ab7880c87ee0c091a0ce29a",
+      "transformation": "只保留冻结清单指纹和参考解验证结论",
+      "byte_identical_to_original": false
     }
   ],
   "authored_batches": [
@@ -8962,6 +8990,15 @@
       "public_excerpt": "evidence/windows-issue7-p0-2026-12-01/场次与证据摘录.json",
       "new_product_runs_from_export": 0,
       "new_product_runs_documented": 1,
+      "formal_comparison_eligible": false
+    },
+    {
+      "date": "2026-12-04",
+      "scope_id": "windows-issue7-p1-2026-12-04",
+      "scope": "五款六场配置观察、Office 回收、页脚逐页判定摘要及分账表。原件保存在评测侧。",
+      "public_excerpt": "evidence/windows-issue7-p1-2026-12-04/README.md",
+      "new_product_runs_from_export": 0,
+      "new_product_runs_documented": 6,
       "formal_comparison_eligible": false
     }
   ]

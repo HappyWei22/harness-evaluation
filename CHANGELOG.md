@@ -2,6 +2,10 @@
 
 按日期记录仓库中已经完成的重要变化，最新记录放在最上面。每周工作、试错过程与后续安排见 [周报目录](docs/周报/)。
 
+## 2026-12-04
+
+- 发布 [Issue #7 P1 五款 ART04 配置观察](evidence/windows-issue7-p1-2026-12-04/README.md)，收录六场的文件回收和逐页页脚结果，以及预注册、参考解验收与机器生成的全尝试摘要。
+
 ## 2026-12-01
 
 - 发布 [Windows 五款运行器和可替换配置](tools/windows-workbench-multiproduct/README.md)，以及 [Issue #7 第一个 P0 验收材料](evidence/windows-issue7-p0-2026-12-01/README.md)。元宝补验一次人工设置的本地保存失败，原场续跑零发题并关账。

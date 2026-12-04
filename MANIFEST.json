@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "scope": "本公开包实际文件指纹，排除本清单自身。",
   "files": [
     {
@@ -14,18 +14,18 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 18352,
-      "sha256": "4ba22a8e2c84134835c37d8ca3abc8a3ec75f8ef6ad85baea3aa00e5646f51b4"
+      "bytes": 18589,
+      "sha256": "3a03fa7df5a72dbba7213af5753930281be9c2dd188754515565adbf0ce40eea"
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 683774,
-      "sha256": "43b8c4925257f74dabf66a3c6689b2bbd4defb9e02819c3b715135faf8009b9d"
+      "bytes": 685665,
+      "sha256": "ce010d29750031070ac4d37c98de58121e181e1a02ef2892faa0bf4d801f6934"
     },
     {
       "path": "README.md",
-      "bytes": 7243,
-      "sha256": "b122fc8c6c2981c0baeaa4d552106b7d6792d39338dedcfc6409b5fb053a33b0"
+      "bytes": 7519,
+      "sha256": "dd682c832f30692887bad34ed5cf62fcb71fb43aeee854510abcc3325e99bf82"
     },
     {
       "path": "cases/ART01/README.md",
@@ -9666,6 +9666,26 @@
       "path": "tools/windows-workbench-multiproduct/配置.example.json",
       "bytes": 2278,
       "sha256": "9b0b3d14eaeaa0dbfeaab2a935b5189648b1f57935f52d42008f051162ff1fa0"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/README.md",
+      "bytes": 4634,
+      "sha256": "60cf11cbe935ec16540715807dec1da00c27acafe276812f11e0bd470b80b20d"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/全尝试摘要.md",
+      "bytes": 3930,
+      "sha256": "65e8c26d33cf1dc4db0039071d775d7ab5f1b3f7d05fd50c1281b1546b0e3912"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/全尝试摘要.json",
+      "bytes": 9271,
+      "sha256": "071517e944cde6365d8afdebad25d29aff5f474924a2752c3c04d6e9898d76ac"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/预注册与离线验收.md",
+      "bytes": 1507,
+      "sha256": "5d0b135447064a622419e08895f522e9db22acabef64b21e2717b1c7d614b494"
     }
   ]
 }
