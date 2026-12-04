@@ -2,6 +2,8 @@
 
 [导师 Issue #7](https://github.com/HappyWei22/harness-evaluation/issues/7) · [预注册与离线验收](预注册与离线验收.md)
 
+[六场脱敏回执、文件指纹与逐页表](run-evidence/README.md)
+
 ## 观察
 
 五款共六场。每场发题一次，18 份 Office 文件均已取回并可解析。

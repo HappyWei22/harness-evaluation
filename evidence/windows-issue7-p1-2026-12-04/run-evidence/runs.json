@@ -1,0 +1,695 @@
+{
+  "schema": "art04-p1-excerpts-v1",
+  "runs": [
+    {
+      "id": "R01",
+      "product": "DeepSeek Harness",
+      "batch": "原批次",
+      "limit_minutes": 30,
+      "configuration": "0.2.2-rc.3／产品 0.2.2.0 · DeepSeek-V4.1-Flash High · 标准模式 · 工作区内修改",
+      "registration_sha256": "3b163616951b9b8320bb43459834fee0c6ac176ea8b3be9c4e9d2e674047ab03",
+      "events": {
+        "dispatch": {
+          "source": "host_report",
+          "at": "2026-12-03T22:35:10.705640+08:00",
+          "count": 1,
+          "basis": "发送控件调用与登记的正式提交"
+        },
+        "accept": {
+          "source": "native_facts",
+          "at": "2026-12-03T22:35:10.822000+08:00",
+          "linked_user_messages": 1,
+          "native_sequence": 8,
+          "basis": "原生用户消息。读取时允许产品移除末尾一个换行。"
+        },
+        "terminal": {
+          "source": "native_facts",
+          "at": "2026-12-03T22:57:49.137000+08:00",
+          "verified": true,
+          "status": "completed",
+          "native_sequence": 773
+        },
+        "restore": {
+          "source": "restore_checkpoint",
+          "at": "2026-12-03T22:58:31.956429+08:00",
+          "verified": true,
+          "remaining_tasks": 0,
+          "remaining_product_processes": 0,
+          "workspace_remains": false
+        },
+        "close": {
+          "source": "closure_receipt",
+          "at": "2026-12-03T22:58:33.316528+08:00",
+          "ledger_submissions": 1,
+          "completion_records": 1,
+          "basis": "宿主台账逐场核对，公开时间来自该行关账字段。"
+        }
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "bytes": 13616516,
+          "sha256": "2b0130796c12e6c3d3e9f09c392ac2802cd9779ded96ecf63954e999f4909f59",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生文件展示工具有对应回执",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "pptx",
+          "bytes": 383492,
+          "sha256": "8328aba9f6ba7fcf2b947ab2caed63abde012ff9dcbf8eec5293ec0536917428",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生文件展示工具有对应回执",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "docx",
+          "bytes": 164236,
+          "sha256": "c2a30c05f894c0155f832857fc0b3fade6d169b8d72a1ea90d56cff81bd124e7",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生文件展示工具有对应回执",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        }
+      ],
+      "pages": {
+        "source": "page_judgments",
+        "pptx_sha256": "8328aba9f6ba7fcf2b947ab2caed63abde012ff9dcbf8eec5293ec0536917428",
+        "expected": 112,
+        "actual": 112,
+        "both": 112,
+        "numeric_month": 0,
+        "missing": 0,
+        "extra": 0,
+        "unreadable": 0
+      },
+      "sources": {
+        "host_report": {
+          "sha256": "26d666c4875e06720031460ad462190b372b600d6827c7bd5cde9ccde5e44df4"
+        },
+        "office_parse": {
+          "sha256": "ca25774f34a086a6e30211d1c4567da0389f9217aaf3717c502155b2c90a92e3"
+        },
+        "page_judgments": {
+          "sha256": "70d5ba1e8620931e25e0ff9bc3609b5479990501c1670660acaf86e37ddb73e8"
+        },
+        "native_facts": {
+          "sha256": "735b40b3d17838e68080fe74c71d2aa8d96d72ef1142f98b3279a30c9fa30e5f"
+        },
+        "native_trace": {
+          "sha256": "ac427e20f186ad686e4ef333ca15c6c96ec4f24d4efda28ca52e0e927839c1c2"
+        },
+        "restore_checkpoint": {
+          "sha256": "85bd9dd5293e6ec08c425da246c0efcbae4bfa6abea597a3240073ed004e5942"
+        },
+        "closure_receipt": {
+          "sha256": "33b1ed196072bc58636da11b08a685a45ea62092e3754b67c9d79ca064117277"
+        }
+      }
+    },
+    {
+      "id": "R02",
+      "product": "WorkBuddy",
+      "batch": "原批次",
+      "limit_minutes": 30,
+      "configuration": "5.11.3.0 · Select model: Hy4 flash · 默认权限",
+      "registration_sha256": "3b163616951b9b8320bb43459834fee0c6ac176ea8b3be9c4e9d2e674047ab03",
+      "events": {
+        "dispatch": {
+          "source": "dispatch_receipt",
+          "at": "2026-12-03T23:00:15.659556+08:00",
+          "count": 1,
+          "basis": "界面发送调用回执。"
+        },
+        "restore": {
+          "source": "host_report",
+          "at": "2026-12-03T23:30:45.752432+08:00",
+          "verified": true,
+          "basis": "检查点恢复成功已写入宿主回执。此处时间取宿主回执完成时间。"
+        },
+        "accept": {
+          "source": "terminal",
+          "at": "2026-12-03T23:09:28.649607+08:00",
+          "linked_user_messages": 1,
+          "basis": "原项目或工作区中的单条原场用户消息。时间为这次复核看到消息的时间。"
+        },
+        "before_stop": {
+          "source": "before_stop",
+          "at": "2026-12-03T23:30:18.399014+08:00",
+          "active_stop_controls": 1
+        },
+        "stop": {
+          "source": "terminal",
+          "at": "2026-12-03T23:30:18.466276+08:00",
+          "original_dialog": true,
+          "followup_submissions": 0
+        },
+        "terminal": {
+          "source": "terminal",
+          "at": "2026-12-03T23:30:27.843610+08:00",
+          "status": "ended_after_stop",
+          "verified": true,
+          "active_stop_controls": 0
+        },
+        "close": {
+          "source": "closure_receipt",
+          "at": "2026-12-03T23:30:46.146432+08:00",
+          "ledger_submissions": 1,
+          "completion_records": 1,
+          "basis": "宿主台账逐场核对，公开时间来自该行关账字段。"
+        }
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "bytes": 13615943,
+          "sha256": "0f2a263fff47600ee61d248d6805701ef5143d525b90e21796e5b620f531c56d",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生对话有同名文件按钮或链接",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "pptx",
+          "bytes": 382351,
+          "sha256": "0fe819cab5ebd4ebd9b3f3972d096da5aa72570c80e4df439efc688b20e4e5df",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生对话有同名文件按钮或链接",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "docx",
+          "bytes": 164229,
+          "sha256": "78b9376029ca5ab650d903c05b93ac8430a313d2f285a1f89b440f59dab1a765",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生对话有同名文件按钮或链接",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        }
+      ],
+      "pages": {
+        "source": "page_judgments",
+        "pptx_sha256": "0fe819cab5ebd4ebd9b3f3972d096da5aa72570c80e4df439efc688b20e4e5df",
+        "expected": 112,
+        "actual": 112,
+        "both": 0,
+        "numeric_month": 0,
+        "missing": 0,
+        "extra": 0,
+        "unreadable": 0
+      },
+      "sources": {
+        "host_report": {
+          "sha256": "886763f3b6cf20313f8d5db07bf90e529a4eb699af756a9d3fc721faeefab944"
+        },
+        "office_parse": {
+          "sha256": "895c162705836e6b25deac7dc10aa06f52803fa936a53993472fc3c37a0b48a6"
+        },
+        "page_judgments": {
+          "sha256": "02a6cdcac074d69ce65c09156de70bbafea82a7af415b4701a2498e5647af061"
+        },
+        "dispatch_receipt": {
+          "sha256": "7f82fb1740642a891fb8c1158beb551521e373726c9580c34a1bfa467bb19dc6"
+        },
+        "before_stop": {
+          "sha256": "7ca294556efba10f52690965ed81b78cfb94eec0521406785d5842d37ca26310"
+        },
+        "terminal": {
+          "sha256": "365941a4963f177b04f14a8903a009fa1af6bb48b56c9047b70ebc36c4d68303"
+        },
+        "closure_receipt": {
+          "sha256": "55f7edf69feaf96ef477eba7caded4e9bd136bcb0f3d9dfde087f1348747a782"
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "product": "豆包工作",
+      "batch": "原批次",
+      "limit_minutes": 30,
+      "configuration": "安装登记 2.37.19／启动器 2.38.3 · 豆包 2.1 Lite 高 · 本地项目 · 按需确认",
+      "registration_sha256": "3b163616951b9b8320bb43459834fee0c6ac176ea8b3be9c4e9d2e674047ab03",
+      "events": {
+        "dispatch": {
+          "source": "dispatch_receipt",
+          "at": "2026-12-03T23:32:41.850397+08:00",
+          "count": 1,
+          "basis": "界面发送调用回执。"
+        },
+        "restore": {
+          "source": "host_report",
+          "at": "2026-12-04T00:04:12.097873+08:00",
+          "verified": true,
+          "basis": "检查点恢复成功已写入宿主回执。此处时间取宿主回执完成时间。"
+        },
+        "accept": {
+          "source": "terminal",
+          "at": "2026-12-03T23:55:43.776752+08:00",
+          "linked_user_messages": 1,
+          "basis": "原项目或工作区中的单条原场用户消息。时间为这次复核看到消息的时间。"
+        },
+        "before_stop": {
+          "source": "before_stop",
+          "at": "2026-12-04T00:02:44.099225+08:00",
+          "active_stop_controls": 1,
+          "output_paths_present": 3
+        },
+        "stop": {
+          "source": "terminal",
+          "at": "2026-12-04T00:02:47.780225+08:00",
+          "original_dialog": true,
+          "followup_submissions": 0
+        },
+        "terminal": {
+          "source": "terminal",
+          "at": "2026-12-04T00:03:04.021326+08:00",
+          "status": "ended_after_stop",
+          "verified": true,
+          "active_stop_controls": 0
+        },
+        "close": {
+          "source": "closure_receipt",
+          "at": "2026-12-04T00:04:12.545279+08:00",
+          "ledger_submissions": 1,
+          "completion_records": 1,
+          "basis": "宿主台账逐场核对，公开时间来自该行关账字段。"
+        }
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "bytes": 13615544,
+          "sha256": "c0e1fca4c34778db2ca344158ceb3f46c0c618f0eedcc7b472b96bd2775a1878",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生入口未取得逐件证明",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "pptx",
+          "bytes": 382097,
+          "sha256": "33422366bf3b52a08e0abf7aefec4b5b99c1aada6f5a0ae392543208afd4f4d1",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生入口未取得逐件证明",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "docx",
+          "bytes": 164228,
+          "sha256": "f1431152132c167fa4254a1ea1138c730f2f987e44f5651160b5db03e8a0aea3",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "原生入口未取得逐件证明",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        }
+      ],
+      "pages": {
+        "source": "page_judgments",
+        "pptx_sha256": "33422366bf3b52a08e0abf7aefec4b5b99c1aada6f5a0ae392543208afd4f4d1",
+        "expected": 112,
+        "actual": 112,
+        "both": 0,
+        "numeric_month": 0,
+        "missing": 0,
+        "extra": 0,
+        "unreadable": 0
+      },
+      "sources": {
+        "host_report": {
+          "sha256": "6f8edec16c7dc9e924bc622b31bceee9cf032dce786ab873c9843bed901de4d4"
+        },
+        "office_parse": {
+          "sha256": "52481e7ef3c2e957ce87c5276771556887bead6d509b36489e4fe48fa5b8ac0c"
+        },
+        "page_judgments": {
+          "sha256": "57000471905148b9c96b343637c1926b5225ec8db2a7766b0e8c7811a5e1fd5e"
+        },
+        "dispatch_receipt": {
+          "sha256": "7200bfae4197720ac4a29f428731cb588fed7b96757da0384a2c1e90d474998c"
+        },
+        "before_stop": {
+          "sha256": "accedc4a45b8321f16890aff5ad6b839959a443d59d373d455aee88297492a50"
+        },
+        "terminal": {
+          "sha256": "66ca34a6aa29f95973c68012e54868e06263ef322c4a92839a8cb5a92a58c2d3"
+        },
+        "closure_receipt": {
+          "sha256": "b5cfe5d7053b616501bc68eeb6fd4bb721f5ccf46b7bfceab121528463d11006"
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "product": "Codex",
+      "batch": "Codex 补测",
+      "limit_minutes": 30,
+      "configuration": "26.1123.13983.0 · GPT‑6.2 Sol（中）· 按需审批 · 工作区可写，沙盒网络关闭",
+      "registration_sha256": "46c99d569467267341f8f3aa98136c8abb38a2ea32d9312dbf58cac4eb10d05c",
+      "events": {
+        "dispatch": {
+          "source": "dispatch_receipt",
+          "at": "2026-12-04T14:53:18.801468+08:00",
+          "count": 1,
+          "basis": "宿主发题许可所对应的发送动作。"
+        },
+        "restore": {
+          "source": "host_report",
+          "at": "2026-12-04T15:08:29.644888+08:00",
+          "verified": true,
+          "basis": "检查点恢复成功已写入宿主回执。此处时间取宿主回执完成时间。"
+        },
+        "accept": {
+          "source": "native_binding",
+          "at": "2026-12-04T14:53:29.156000+08:00",
+          "linked_user_messages": 1,
+          "basis": "同一会话的单条用户消息，解除原生日志里的 Markdown 转义后与冻结题面相符。"
+        },
+        "terminal": {
+          "source": "native_summary",
+          "at": "2026-12-04T15:00:09.167000+08:00",
+          "status": "completed",
+          "verified": true,
+          "native_event": "task_complete"
+        },
+        "close": {
+          "source": "closure_receipt",
+          "at": "2026-12-04T15:08:30.251423+08:00",
+          "ledger_submissions": 1,
+          "completion_records": 1,
+          "basis": "宿主台账逐场核对，公开时间来自该行关账字段。"
+        }
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "bytes": 13616558,
+          "sha256": "29ce4e98809d730f4d35a519472614f5e64ae17e58efec88624cdb09bf5ebf3e",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "最终回复有同名链接",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "pptx",
+          "bytes": 385249,
+          "sha256": "7b93780735187176b96845a67e99b4c273a0feeae0f884e4c90bd7ef97133fea",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "最终回复有同名链接",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "docx",
+          "bytes": 164515,
+          "sha256": "488aef3ef8c55cf3e1c579907eec7c0efddbf02b7c63af0f8294532640f0a7cf",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "最终回复有同名链接",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        }
+      ],
+      "pages": {
+        "source": "page_judgments",
+        "pptx_sha256": "7b93780735187176b96845a67e99b4c273a0feeae0f884e4c90bd7ef97133fea",
+        "expected": 112,
+        "actual": 112,
+        "both": 112,
+        "numeric_month": 0,
+        "missing": 0,
+        "extra": 0,
+        "unreadable": 0
+      },
+      "sources": {
+        "host_report": {
+          "sha256": "5fc9d8b7adf10095a4f3fa52aa1c89028a84abe13beaa067ef83f297cddebc19"
+        },
+        "office_parse": {
+          "sha256": "f231d3fbcca324ad460b58780ee4bbc710d16a92e990c12d7614f2ab6cf5b756"
+        },
+        "page_judgments": {
+          "sha256": "0b4abca90e376a296eccdf9931cb6fc5ca6588795efcbaec08b9da41821415de"
+        },
+        "dispatch_receipt": {
+          "sha256": "ca2e33b04da1c1e00db3e4cc1c5abaa8af08b0b54e698e38a3ff6daf20ea91c8"
+        },
+        "native_summary": {
+          "sha256": "a133055eaf21ccb3f3dd1190327d4af5517530c9a72aaa92dc7a16180108cc99"
+        },
+        "native_binding": {
+          "sha256": "ff30cafa85bdebfda1006129f4debc30d432fd87af28afb7c5237b084ba05caf"
+        },
+        "native_trace": {
+          "sha256": "fbba09754d36e57c11f7d87917bec25ef5a85a04f84321b2376942ecb5a5352c"
+        },
+        "closure_receipt": {
+          "sha256": "90008251c23176c01a051ae1a103d707c59590d0d67bcadf8eabc4fec4ddf0d0"
+        }
+      }
+    },
+    {
+      "id": "R05",
+      "product": "元宝",
+      "batch": "45 分钟补测",
+      "limit_minutes": 45,
+      "configuration": "2.95.1.611 · Hy4 · 专家模式 · 原生附件对话",
+      "registration_sha256": "53c6fb24ec30aeb54570c3bc8c146dfd565e53a129bbdb6a91b6f897bac57cd2",
+      "events": {
+        "dispatch": {
+          "source": "dispatch_receipt",
+          "at": "2026-12-04T17:20:03.581660+08:00",
+          "count": 1,
+          "basis": "界面发送调用回执。"
+        },
+        "restore": {
+          "source": "host_report",
+          "at": "2026-12-04T17:46:58.993269+08:00",
+          "verified": true,
+          "basis": "检查点恢复成功已写入宿主回执。此处时间取宿主回执完成时间。"
+        },
+        "accept": {
+          "source": "acceptance",
+          "at": "2026-12-04T17:20:04.682142+08:00",
+          "linked_user_messages": 1,
+          "basis": "同一对话只匹配一条完整题面。"
+        },
+        "terminal": {
+          "source": "terminal",
+          "at": "2026-12-04T17:44:54.528525+08:00",
+          "status": "completed",
+          "verified": true,
+          "active_stop_controls": 0,
+          "feedback_found": true
+        },
+        "close": {
+          "source": "closure_receipt",
+          "at": "2026-12-04T17:46:59.961413+08:00",
+          "ledger_submissions": 1,
+          "completion_records": 1,
+          "basis": "宿主台账逐场核对，公开时间来自该行关账字段。"
+        }
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "bytes": 13912182,
+          "sha256": "e8be1656e70160c6a0023bf6da0a3f31e3ef5a57337a8612c22c14349f85c982",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "有同名下载或交付控件",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "pptx",
+          "bytes": 410662,
+          "sha256": "7da5a67d391c5fb69b1e684d4a909250dbe1ba60569e713dbc4fe65d55acf062",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "有同名下载或交付控件",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "docx",
+          "bytes": 177387,
+          "sha256": "d5080d10ca4c27261e59f23ed14fd71f31c7d1229d51c53ed94f080710f6c0b9",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "有同名下载或交付控件",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        }
+      ],
+      "pages": {
+        "source": "page_judgments",
+        "pptx_sha256": "7da5a67d391c5fb69b1e684d4a909250dbe1ba60569e713dbc4fe65d55acf062",
+        "expected": 112,
+        "actual": 112,
+        "both": 112,
+        "numeric_month": 0,
+        "missing": 0,
+        "extra": 0,
+        "unreadable": 0
+      },
+      "sources": {
+        "host_report": {
+          "sha256": "5535cff0b5f24ce149519caf80ed7516e9316d66839ee13edbc99c99888a6a5e"
+        },
+        "office_parse": {
+          "sha256": "ddbc144833df6c90ba4a6ad8a62ef7fce9023652139774fade0321965af8e84c"
+        },
+        "page_judgments": {
+          "sha256": "885bf3fa3ce225bfde152e39e9a0c6ca339fbfe4caebcb11e2bf1db487bd1ca2"
+        },
+        "dispatch_receipt": {
+          "sha256": "108552402c86625f4deac89afd6671c0747915b9292c1837e55caa632a7b1459"
+        },
+        "acceptance": {
+          "sha256": "1b1b6330fcef13c4cd37de149006480ee30b10932667f28217d50cc09d80943a"
+        },
+        "terminal": {
+          "sha256": "f1f163e3de86c3558054a0bb3eee48b49b79ee9c37d48d4fa3d5be2b30d1b87e"
+        },
+        "closure_receipt": {
+          "sha256": "f27f9edb5de8711c084d45880af933980d3882c69d81568fff4de4e0182b596b"
+        }
+      }
+    },
+    {
+      "id": "R06",
+      "product": "豆包工作",
+      "batch": "45 分钟补测",
+      "limit_minutes": 45,
+      "configuration": "安装登记 2.37.19／启动器 2.38.3／运行构建未知 · 豆包 2.1 Lite 高 · 本地项目 · 按需确认",
+      "registration_sha256": "53c6fb24ec30aeb54570c3bc8c146dfd565e53a129bbdb6a91b6f897bac57cd2",
+      "events": {
+        "dispatch": {
+          "source": "dispatch_receipt",
+          "at": "2026-12-04T17:48:56.931018+08:00",
+          "count": 1,
+          "basis": "界面发送调用回执。"
+        },
+        "restore": {
+          "source": "host_report",
+          "at": "2026-12-04T18:36:57.535926+08:00",
+          "verified": true,
+          "basis": "检查点恢复成功已写入宿主回执。此处时间取宿主回执完成时间。"
+        },
+        "accept": {
+          "source": "terminal",
+          "at": "2026-12-04T18:33:32.879281+08:00",
+          "linked_user_messages": 1,
+          "basis": "原项目或工作区中的单条原场用户消息。时间为这次复核看到消息的时间。"
+        },
+        "before_stop": {
+          "source": "before_stop",
+          "at": "2026-12-04T18:34:01.367896+08:00",
+          "active_stop_controls": 1,
+          "output_paths_present": 3
+        },
+        "stop": {
+          "source": "terminal",
+          "at": "2026-12-04T18:34:06.240905+08:00",
+          "original_dialog": true,
+          "followup_submissions": 0
+        },
+        "terminal": {
+          "source": "terminal",
+          "at": "2026-12-04T18:34:22.220847+08:00",
+          "status": "ended_after_stop",
+          "verified": true,
+          "active_stop_controls": 0
+        },
+        "close": {
+          "source": "closure_receipt",
+          "at": "2026-12-04T18:36:57.891989+08:00",
+          "ledger_submissions": 1,
+          "completion_records": 1,
+          "basis": "宿主台账逐场核对，公开时间来自该行关账字段。"
+        }
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "bytes": 13616100,
+          "sha256": "68da99a18cb4c71071a8cc34987604f7fca1a9c28d5cad29285633b623c60cd8",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "入口未核实",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "pptx",
+          "bytes": 382108,
+          "sha256": "7d02811873b5deabd7341e7b2e20378fe47d73c0fb347a7c9a84b5cf0025269b",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "入口未核实",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        },
+        {
+          "format": "docx",
+          "bytes": 164233,
+          "sha256": "1131ae3ff6c2d21620450a5bc397301a79f2b75ee83e5cd94e8df6a900585fd1",
+          "host_matches": true,
+          "parseable": true,
+          "delivery": "入口未核实",
+          "source": "host_report",
+          "parse_source": "office_parse"
+        }
+      ],
+      "pages": {
+        "source": "page_judgments",
+        "pptx_sha256": "7d02811873b5deabd7341e7b2e20378fe47d73c0fb347a7c9a84b5cf0025269b",
+        "expected": 112,
+        "actual": 112,
+        "both": 0,
+        "numeric_month": 0,
+        "missing": 0,
+        "extra": 0,
+        "unreadable": 0
+      },
+      "sources": {
+        "host_report": {
+          "sha256": "5c04a3c01f81245c0c8410ae8352dcdc62ff3a373e281ff07d6828dbc9d9c368"
+        },
+        "office_parse": {
+          "sha256": "f1e0602e9c279dc1acca9085bd73ee03ddfb0e0e25c550afb3f71758d377feae"
+        },
+        "page_judgments": {
+          "sha256": "de1a5150e21b42427737c70a8325ab8d0d88fe9c6178d11e681d20cb79223a0e"
+        },
+        "dispatch_receipt": {
+          "sha256": "b65a7a9dff72f9e23eabac86ae47d39d5a41923f89e4bed467da1a76157c2c41"
+        },
+        "before_stop": {
+          "sha256": "5f3ebeafdf827ba958b8a48840baa907143cdc0ce395a2258a38edce0fc5f507"
+        },
+        "terminal": {
+          "sha256": "3957edcdac3da0e8ab7d624dbfe66d916f9e7e40e5de41540a4f8d8b6af6bfc4"
+        },
+        "closure_receipt": {
+          "sha256": "6f01140c272937e4353ad3de5425dff4cbd94314570557fb3f34dadb3157b948"
+        }
+      }
+    }
+  ]
+}

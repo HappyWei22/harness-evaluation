@@ -14,13 +14,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 18589,
-      "sha256": "3a03fa7df5a72dbba7213af5753930281be9c2dd188754515565adbf0ce40eea"
+      "bytes": 18711,
+      "sha256": "42be1048567171832838d044375969f2837e7c3ca44598a9f99377e9456db553"
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 685665,
-      "sha256": "ce010d29750031070ac4d37c98de58121e181e1a02ef2892faa0bf4d801f6934"
+      "bytes": 687165,
+      "sha256": "d3cb278836035562512b6e1fa9df1dbc2cdab46a853b87bf84d085e1c1e428b8"
     },
     {
       "path": "README.md",
@@ -9669,8 +9669,8 @@
     },
     {
       "path": "evidence/windows-issue7-p1-2026-12-04/README.md",
-      "bytes": 4634,
-      "sha256": "60cf11cbe935ec16540715807dec1da00c27acafe276812f11e0bd470b80b20d"
+      "bytes": 4707,
+      "sha256": "9f0b5284189bfe1a0025ba1dc30cfb79ed6bdafd847b5b1cc4394f420592068a"
     },
     {
       "path": "evidence/windows-issue7-p1-2026-12-04/全尝试摘要.md",
@@ -9686,6 +9686,26 @@
       "path": "evidence/windows-issue7-p1-2026-12-04/预注册与离线验收.md",
       "bytes": 1507,
       "sha256": "5d0b135447064a622419e08895f522e9db22acabef64b21e2717b1c7d614b494"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/README.md",
+      "bytes": 2440,
+      "sha256": "dddc91913685369a7fb59380c02cbd04d84fa079e8d5d44fabeb0b30c5661129"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/runs.json",
+      "bytes": 24678,
+      "sha256": "824f310cb56bea7693d316767de999bc310f74d24c264e4b381369a1c3995961"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/pages.csv",
+      "bytes": 22811,
+      "sha256": "420b9e8d149d7b9c1315b16ab6ae2da9306faa0269706ff6f91b8acf22cd68d8"
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/verify.py",
+      "bytes": 4266,
+      "sha256": "0cf7e33c8f83227d3d39a8b74d9d6bf0a80380b617b77b87c47daf147dab7f47"
     }
   ]
 }

@@ -8939,6 +8939,34 @@
       "original_sha256": "1a0164685702abe25d36692d293c432f5271c3863ab7880c87ee0c091a0ce29a",
       "transformation": "只保留冻结清单指纹和参考解验证结论",
       "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/README.md",
+      "original_source": "Issue #7 P1 本地脱敏补证导出程序",
+      "original_sha256": "eb5dda22b75985cac0134b9d1f4e6ff38a7746996f8cc3d22787a61388b929f0",
+      "transformation": "本地按允许字段生成，逐场原件指纹见证据包。",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/runs.json",
+      "original_source": "Issue #7 P1 本地脱敏补证导出程序",
+      "original_sha256": "eb5dda22b75985cac0134b9d1f4e6ff38a7746996f8cc3d22787a61388b929f0",
+      "transformation": "本地按允许字段生成，逐场原件指纹见证据包。",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/pages.csv",
+      "original_source": "Issue #7 P1 本地脱敏补证导出程序",
+      "original_sha256": "eb5dda22b75985cac0134b9d1f4e6ff38a7746996f8cc3d22787a61388b929f0",
+      "transformation": "本地按允许字段生成，逐场原件指纹见证据包。",
+      "byte_identical_to_original": false
+    },
+    {
+      "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/verify.py",
+      "original_source": "Issue #7 P1 本地核验脚本",
+      "original_sha256": "0cf7e33c8f83227d3d39a8b74d9d6bf0a80380b617b77b87c47daf147dab7f47",
+      "transformation": "公开离线核验脚本",
+      "byte_identical_to_original": true
     }
   ],
   "authored_batches": [
