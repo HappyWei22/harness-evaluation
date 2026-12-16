@@ -16,3 +16,5 @@ evidence/windows-issue7-p0-2026-12-01/** -text whitespace=cr-at-eol
 # 下列旧源码带有末尾空行，保留指纹对应的字节。
 tools/windows-workbench-multiproduct/runner-src/gate/windows/attempt_completion.py whitespace=cr-at-eol,-blank-at-eof
 tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_host.ps1 whitespace=cr-at-eol,-blank-at-eof
+# 保留第 8 周复核摘录及自测脚本的文件指纹。
+evidence/windows-issue8-2026-12-16/** -text whitespace=cr-at-eol

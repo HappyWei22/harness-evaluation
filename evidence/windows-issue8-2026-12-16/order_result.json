@@ -1,0 +1,194 @@
+{
+  "id": "ORDER-20261216T083258030960Z",
+  "activity": "自测",
+  "time": "2026-12-16T08:32:58.030960+00:00",
+  "task_version": "Issue8-order-v1",
+  "product_version": "不适用，元宝单题公开模板 1a847a2",
+  "model": "未调用",
+  "skills": "未调用",
+  "tools": [
+    "Python 3.12.7",
+    "Windows PowerShell",
+    "SQLite"
+  ],
+  "permissions": "临时目录，普通用户",
+  "evidence": "E1 自测结果，E2 模拟事件与程序输出",
+  "verdict": "通过",
+  "product_runs": 0,
+  "actual_dispatches": 0,
+  "scripts": {
+    "order_test.py": "111c13c0a2e8aeb4e9012351e5cdb39c6b01536bed8b4ec8719c53fcb98c25dd",
+    "host_order.ps1": "3008f8b75cdae3a52f84558cd6fb5f50cfe7376b6c994a2a6357be70997660e3",
+    "运行器指纹.json": "b085ce95177a12caa6d9908857be8a26611b3bc459330040b0e3eb0b7274694c"
+  },
+  "host": [
+    {
+      "terminal": false,
+      "file": false,
+      "delivery": false,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": false,
+      "file": false,
+      "delivery": true,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": false,
+      "file": true,
+      "delivery": false,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": false,
+      "file": true,
+      "delivery": true,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": true,
+      "file": false,
+      "delivery": false,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": true,
+      "file": false,
+      "delivery": true,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": true,
+      "file": true,
+      "delivery": false,
+      "archive": false,
+      "restore_eligible": false
+    },
+    {
+      "terminal": true,
+      "file": true,
+      "delivery": true,
+      "archive": true,
+      "restore_eligible": true
+    }
+  ],
+  "traces": [
+    {
+      "order": [
+        "file",
+        "terminal"
+      ],
+      "steps": [
+        {
+          "event": "file",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked",
+          "terminal": false,
+          "file": true,
+          "restore_eligible": false
+        },
+        {
+          "event": "file",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked",
+          "terminal": false,
+          "file": true,
+          "restore_eligible": false
+        },
+        {
+          "event": "terminal (both present, awaiting restore)",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked",
+          "terminal": true,
+          "file": true,
+          "restore_eligible": true
+        },
+        {
+          "event": "wrong run id",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked"
+        },
+        {
+          "event": "corrupt host copy",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked"
+        },
+        {
+          "event": "valid then duplicate",
+          "closed": true,
+          "second": "claimed once",
+          "ledger_closures": 1,
+          "synthetic_submission_markers": 1,
+          "duplicate_rejected": true
+        }
+      ]
+    },
+    {
+      "order": [
+        "terminal",
+        "file"
+      ],
+      "steps": [
+        {
+          "event": "terminal",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked",
+          "terminal": true,
+          "file": false,
+          "restore_eligible": false
+        },
+        {
+          "event": "terminal",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked",
+          "terminal": true,
+          "file": false,
+          "restore_eligible": false
+        },
+        {
+          "event": "file (both present, awaiting restore)",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked",
+          "terminal": true,
+          "file": true,
+          "restore_eligible": true
+        },
+        {
+          "event": "wrong run id",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked"
+        },
+        {
+          "event": "corrupt host copy",
+          "closed": false,
+          "second": "queued",
+          "admission": "blocked"
+        },
+        {
+          "event": "valid then duplicate",
+          "closed": true,
+          "second": "claimed once",
+          "ledger_closures": 1,
+          "synthetic_submission_markers": 1,
+          "duplicate_rejected": true
+        }
+      ]
+    }
+  ]
+}

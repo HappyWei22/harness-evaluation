@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-16",
   "scope": "本公开包实际文件指纹，排除本清单自身。",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 1356,
-      "sha256": "9de0a26f80a72b66cccfbb2b0ad7b61d8854abaa51447dcfdb15fc4d04cbe3a1"
+      "bytes": 1484,
+      "sha256": "6cfed877d801d82ab7d0f91ef6ac85f42f0dac8b4b7e1f6a44076692d43526e5"
     },
     {
       "path": ".gitignore",
@@ -14,18 +14,18 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 18711,
-      "sha256": "42be1048567171832838d044375969f2837e7c3ca44598a9f99377e9456db553"
+      "bytes": 18976,
+      "sha256": "640577ab302b49d704a7a4f8819076082017b131ee7159d01bd158d8f68c6d7f"
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 687165,
-      "sha256": "d3cb278836035562512b6e1fa9df1dbc2cdab46a853b87bf84d085e1c1e428b8"
+      "bytes": 687597,
+      "sha256": "911c14a1927691fff3b41b8cf45dea5c536bf25920026175eaebcfff15644a65"
     },
     {
       "path": "README.md",
-      "bytes": 7519,
-      "sha256": "dd682c832f30692887bad34ed5cf62fcb71fb43aeee854510abcc3325e99bf82"
+      "bytes": 7825,
+      "sha256": "3338d484b31d4b369059881b3dee8f9bfdaaf05a448bcd21285765b913654f0d"
     },
     {
       "path": "cases/ART01/README.md",
@@ -9706,6 +9706,56 @@
       "path": "evidence/windows-issue7-p1-2026-12-04/run-evidence/verify.py",
       "bytes": 4266,
       "sha256": "0cf7e33c8f83227d3d39a8b74d9d6bf0a80380b617b77b87c47daf147dab7f47"
+    },
+    {
+      "path": "docs/阶段进展/第8周反馈后累计报告.md",
+      "bytes": 9174,
+      "sha256": "73527d32116b6d302de9bdfaf8810d6257470b19a0c6a0f68a9518aca77abe3a"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/host_order.ps1",
+      "bytes": 2298,
+      "sha256": "3008f8b75cdae3a52f84558cd6fb5f50cfe7376b6c994a2a6357be70997660e3"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/local_checks.json",
+      "bytes": 13154,
+      "sha256": "33698ba83cb271269dfbc4502ebd443bd15b625670a7ce865af99bf07f094b0b"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/order_result.json",
+      "bytes": 4676,
+      "sha256": "5425a7eaec763bbdf98cf7994381284317310a20315d48264c22f9e73a8aa4a2"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/order_test.py",
+      "bytes": 7772,
+      "sha256": "111c13c0a2e8aeb4e9012351e5cdb39c6b01536bed8b4ec8719c53fcb98c25dd"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/README.md",
+      "bytes": 6991,
+      "sha256": "121f9939fe4dedca526b02524c4cdee415b6ecafa809763531713b41d37e410f"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/review.json",
+      "bytes": 10140,
+      "sha256": "bf6743c184ee70d6bb51493eb51f9dcbf78234741a82cd0ef5154e3e3c20ca71"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/verify_review.py",
+      "bytes": 2642,
+      "sha256": "300583409dab916b14fefda061c19d35f7227e5a6f073d740922e0313c16e3bb"
+    },
+    {
+      "path": "evidence/windows-issue8-2026-12-16/答辩案例.md",
+      "bytes": 2882,
+      "sha256": "791c40b42bbf328e48de1a19a639cc553d97d984854bcfc29e8d3cbd5e52e016"
+    },
+    {
+      "path": "docs/周报/第8周周报.md",
+      "bytes": 9993,
+      "sha256": "6e61e7c8b6de51616723c4f979af6b52f95a6401b3010cd0e39ec9136f60ca82"
     }
   ]
 }
