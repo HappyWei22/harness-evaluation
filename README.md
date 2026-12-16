@@ -6,6 +6,7 @@
 
 | 成果 | 已验证的范围 | 入口 |
 | --- | --- | --- |
+| **Issue #8 · 三文件业务复核** | 核对六场原件、取件渠道、业务目标与来源冲突。两种关账顺序已自测，人员核签与换机待完成。 | [累计报告](docs/阶段进展/第8周反馈后累计报告.md) · [复核入口](evidence/windows-issue8-2026-12-16/README.md) |
 | **Issue #7 P1 · 五款 ART04 配置观察** | 六场各发题一次，18 份 Office 文件均取回并可解析。逐页核对报告月份和完整版本，保留各批次及观察时限。 | [P1 报告与全尝试摘要](evidence/windows-issue7-p1-2026-12-04/README.md) |
 | **Issue #7 第一个 P0** | 五款 Windows 运行器的配置和源码版本已公开。元宝正常流程与首次保存失败后的原场恢复均有实跑证据，所列场次各发题一次。 | [运行器与换机配置](tools/windows-workbench-multiproduct/README.md) · [验收报告与全尝试表](evidence/windows-issue7-p0-2026-12-01/README.md) |
 | **Windows 五款产品工作台实机验收** | DSH、WorkBuddy、Codex、豆包工作与元宝均有工作台实机关账记录。元宝 v2 同一队列的两道短题已先后完成。 | [五款产品与元宝队列证据](evidence/windows-workbench-queue-2026-12-01/README.md) · [早期实机记录与样例](evidence/windows-workbench-multiproduct-2026-11-29/README.md) |

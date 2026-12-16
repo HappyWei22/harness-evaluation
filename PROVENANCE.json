@@ -9028,6 +9028,15 @@
       "new_product_runs_from_export": 0,
       "new_product_runs_documented": 6,
       "formal_comparison_eligible": false
+    },
+    {
+      "date": "2026-12-16",
+      "scope_id": "windows-issue8-2026-12-16",
+      "scope": "六场已记录的 ART04 首轮业务复核、工作台自测及累计报告。保留原分。原件与人员核签分开管理。",
+      "public_excerpt": "evidence/windows-issue8-2026-12-16/README.md",
+      "new_product_runs_from_export": 0,
+      "new_product_runs_documented": 0,
+      "formal_comparison_eligible": false
     }
   ]
 }
