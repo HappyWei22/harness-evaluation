@@ -18,3 +18,4 @@ tools/windows-workbench-multiproduct/runner-src/gate/windows/attempt_completion.
 tools/windows-workbench-multiproduct/runner-src/gate/windows/yuanbao_host.ps1 whitespace=cr-at-eol,-blank-at-eof
 # 保留第 8 周复核摘录及自测脚本的文件指纹。
 evidence/windows-issue8-2026-12-16/** -text whitespace=cr-at-eol
+evidence/windows-issue11-2026-12-29/** -text whitespace=cr-at-eol

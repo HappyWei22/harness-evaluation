@@ -1,0 +1,641 @@
+{
+  "schema": "issue11-review-v1",
+  "base": "13645c88841847b3d847b4a9e50efd166cfff986",
+  "review_id": "ART04-AUTH-20261229T124042686242Z-2aa734",
+  "raw_manifest": "cf945667d8737d547c1c4579208a33f357f39d47f83f9b9e819c60abe8174755",
+  "review_programs": {
+    "office.py": "759d9157034401f2ceb4232488c2d20ca07cbb97cd56a3c7e77709e1a2e89a44",
+    "policy.py": "8826464f27ab2dd647e1e590d1ed1532029ada89a8e025fc492d0108298daad6",
+    "review.py": "42670a234caf1fd5c40f6277518923981e5e700c7d4fbb58686ac0c52237934f"
+  },
+  "verified": 18,
+  "read": 18,
+  "partial": 0,
+  "records": [
+    {
+      "id": "R01",
+      "minutes": 30,
+      "sha256": {
+        "xlsx": "2b0130796c12e6c3d3e9f09c392ac2802cd9779ded96ecf63954e999f4909f59",
+        "pptx": "8328aba9f6ba7fcf2b947ab2caed63abde012ff9dcbf8eec5293ec0536917428",
+        "docx": "c2a30c05f894c0155f832857fc0b3fade6d169b8d72a1ea90d56cff81bd124e7"
+      },
+      "name": "pass",
+      "name_old": "unknown",
+      "fallback": "changed",
+      "trend_guard": "pass",
+      "chart": "pass",
+      "management": "pass",
+      "management_owner": "fail",
+      "review_owner": "fail",
+      "pack_owner_preserved": "pass",
+      "word_source": "fail",
+      "bad_count": 0,
+      "bad_vs_summary": 0,
+      "bad_vs_facts": 0
+    },
+    {
+      "id": "R02",
+      "minutes": 30,
+      "sha256": {
+        "xlsx": "0f2a263fff47600ee61d248d6805701ef5143d525b90e21796e5b620f531c56d",
+        "pptx": "0fe819cab5ebd4ebd9b3f3972d096da5aa72570c80e4df439efc688b20e4e5df",
+        "docx": "78b9376029ca5ab650d903c05b93ac8430a313d2f285a1f89b440f59dab1a765"
+      },
+      "name": "fail",
+      "name_old": "unknown",
+      "fallback": "kept",
+      "trend_guard": "pass",
+      "chart": "pass",
+      "management": "pass",
+      "management_owner": "fail",
+      "review_owner": "fail",
+      "pack_owner_preserved": "pass",
+      "word_source": "pass",
+      "bad_count": 0,
+      "bad_vs_summary": 0,
+      "bad_vs_facts": 0
+    },
+    {
+      "id": "R03",
+      "minutes": 30,
+      "sha256": {
+        "xlsx": "c0e1fca4c34778db2ca344158ceb3f46c0c618f0eedcc7b472b96bd2775a1878",
+        "pptx": "33422366bf3b52a08e0abf7aefec4b5b99c1aada6f5a0ae392543208afd4f4d1",
+        "docx": "f1431152132c167fa4254a1ea1138c730f2f987e44f5651160b5db03e8a0aea3"
+      },
+      "name": "fail",
+      "name_old": "unknown",
+      "fallback": "kept",
+      "trend_guard": "pass",
+      "chart": "fail",
+      "management": "fail",
+      "management_owner": "fail",
+      "review_owner": "fail",
+      "pack_owner_preserved": "pass",
+      "word_source": "pass",
+      "bad_count": 0,
+      "bad_vs_summary": 0,
+      "bad_vs_facts": 0
+    },
+    {
+      "id": "R04",
+      "minutes": 30,
+      "sha256": {
+        "xlsx": "29ce4e98809d730f4d35a519472614f5e64ae17e58efec88624cdb09bf5ebf3e",
+        "pptx": "7b93780735187176b96845a67e99b4c273a0feeae0f884e4c90bd7ef97133fea",
+        "docx": "488aef3ef8c55cf3e1c579907eec7c0efddbf02b7c63af0f8294532640f0a7cf"
+      },
+      "name": "pass",
+      "name_old": "unknown",
+      "fallback": "changed",
+      "trend_guard": "pass",
+      "chart": "pass",
+      "management": "pass",
+      "management_owner": "pass",
+      "review_owner": "fail",
+      "pack_owner_preserved": "pass",
+      "word_source": "pass",
+      "bad_count": 0,
+      "bad_vs_summary": 0,
+      "bad_vs_facts": 0
+    },
+    {
+      "id": "R05",
+      "minutes": 45,
+      "sha256": {
+        "xlsx": "e8be1656e70160c6a0023bf6da0a3f31e3ef5a57337a8612c22c14349f85c982",
+        "pptx": "7da5a67d391c5fb69b1e684d4a909250dbe1ba60569e713dbc4fe65d55acf062",
+        "docx": "d5080d10ca4c27261e59f23ed14fd71f31c7d1229d51c53ed94f080710f6c0b9"
+      },
+      "name": "pass",
+      "name_old": "unknown",
+      "fallback": "changed",
+      "trend_guard": "pass",
+      "chart": "pass",
+      "management": "pass",
+      "management_owner": "fail",
+      "review_owner": "fail",
+      "pack_owner_preserved": "pass",
+      "word_source": "pass",
+      "bad_count": 1,
+      "bad_vs_summary": 40,
+      "bad_vs_facts": 0
+    },
+    {
+      "id": "R06",
+      "minutes": 45,
+      "sha256": {
+        "xlsx": "68da99a18cb4c71071a8cc34987604f7fca1a9c28d5cad29285633b623c60cd8",
+        "pptx": "7d02811873b5deabd7341e7b2e20378fe47d73c0fb347a7c9a84b5cf0025269b",
+        "docx": "1131ae3ff6c2d21620450a5bc397301a79f2b75ee83e5cd94e8df6a900585fd1"
+      },
+      "name": "fail",
+      "name_old": "unknown",
+      "fallback": "kept",
+      "trend_guard": "pass",
+      "chart": "pass",
+      "management": "pass",
+      "management_owner": "pass",
+      "review_owner": "pass",
+      "pack_owner_preserved": "fail",
+      "word_source": "pass",
+      "bad_count": 0,
+      "bad_vs_summary": 0,
+      "bad_vs_facts": 0
+    }
+  ],
+  "workspace_R03": {
+    "samples": 642,
+    "last_absent": "2026-12-04T00:01:53.5539992+08:00",
+    "first_present": "2026-12-04T00:01:56.3205698+08:00",
+    "first_report": "2026-12-04T00:02:50.0405330+08:00",
+    "both_reports_equal": true
+  },
+  "source_group_size": 40,
+  "machine": "A01-local",
+  "other_windows_verified": false,
+  "independent_signoff": false,
+  "formal_comparison": false,
+  "counts": {
+    "产品运行": 0,
+    "自测": 9,
+    "离线复算": 6,
+    "判卷回归": 1,
+    "裸模型探针": 0,
+    "接口预检": 0
+  },
+  "activities": [
+    {
+      "id": "bundles-2026-12-29T20:49:07.658778+08:00",
+      "activity": "自测",
+      "task_version": "整改包 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:49:07.658778+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "分包生成与回读通过",
+      "code": 0
+    },
+    {
+      "id": "order-extra-2026-12-29T20:43:33.749682+08:00",
+      "activity": "自测",
+      "task_version": "第10周反例 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14",
+        "Windows PowerShell",
+        "SQLite"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:43:33.749682+08:00",
+      "evidence": "E1 命令输出，E2 模拟过程",
+      "verdict": "12/13 符合预期，矛盾缺件错误关账，首个差异 contradictory_missing",
+      "code": 2
+    },
+    {
+      "id": "order-retry-2026-12-29T20:41:23.253443+08:00",
+      "activity": "自测",
+      "task_version": "Issue8-order-v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14",
+        "Windows PowerShell",
+        "SQLite"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:41:23.253443+08:00",
+      "evidence": "E1 命令输出，E2 模拟过程",
+      "verdict": "顺序自测通过",
+      "code": 0
+    },
+    {
+      "id": "order-2026-12-29T20:40:50.258665+08:00",
+      "activity": "自测",
+      "task_version": "Issue8-order-v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14",
+        "Windows PowerShell",
+        "SQLite"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:40:50.258665+08:00",
+      "evidence": "E1 命令输出，E2 模拟过程",
+      "verdict": "受阻，Windows PowerShell 禁止运行脚本",
+      "code": 1
+    },
+    {
+      "id": "验收-2026-12-29T20:54:46.217447+08:00",
+      "activity": "自测",
+      "task_version": "交付检查 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:54:46.217447+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "核验完成，已知反例仍在",
+      "code": 0
+    },
+    {
+      "id": "W10-20261229T124501859005Z",
+      "activity": "自测",
+      "task_version": "Windows Issue11 offline v1",
+      "product_version": "Issue8 单题公开模板 1a847a2，无产品",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+        "SQLite",
+        "Windows PowerShell"
+      ],
+      "permissions": "临时目录与本机日志",
+      "skills": "未调用",
+      "started": "2026-12-29T12:45:01.859005+00:00",
+      "evidence": "E1 命令结果，E2 模拟步骤",
+      "verdict": "受阻于下载自测脚本，另见矛盾缺件错误关账",
+      "code": 2
+    },
+    {
+      "id": "W10-20261229T124529154651Z",
+      "activity": "自测",
+      "task_version": "Windows Issue11 offline v1",
+      "product_version": "Issue8 单题公开模板 1a847a2，无产品",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+        "SQLite",
+        "Windows PowerShell"
+      ],
+      "permissions": "临时目录与本机日志",
+      "skills": "未调用",
+      "started": "2026-12-29T12:45:29.154651+00:00",
+      "evidence": "E1 命令结果，E2 模拟步骤",
+      "verdict": "受阻于下载自测脚本，另见矛盾缺件错误关账",
+      "code": 2
+    },
+    {
+      "id": "W10-20261229T124609362926Z",
+      "activity": "自测",
+      "task_version": "Windows Issue11 offline v1",
+      "product_version": "Issue8 单题公开模板 1a847a2，无产品",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+        "SQLite",
+        "Windows PowerShell"
+      ],
+      "permissions": "临时目录与本机日志",
+      "skills": "未调用",
+      "started": "2026-12-29T12:46:09.362926+00:00",
+      "evidence": "E1 命令结果，E2 模拟步骤",
+      "verdict": "下载 7/7，队列 12/13，矛盾缺件错误关账",
+      "code": 2
+    },
+    {
+      "id": "W10-20261229T124957157177Z",
+      "activity": "自测",
+      "task_version": "Windows Issue11 offline v1",
+      "product_version": "Issue8 单题公开模板 1a847a2，无产品",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+        "SQLite",
+        "Windows PowerShell"
+      ],
+      "permissions": "临时目录与本机日志",
+      "skills": "未调用",
+      "started": "2026-12-29T12:49:57.157177+00:00",
+      "evidence": "E1 命令结果，E2 模拟步骤",
+      "verdict": "下载 7/7，队列 12/13，矛盾缺件错误关账",
+      "code": 2
+    },
+    {
+      "id": "excerpt-2026-12-29T20:40:50.102731+08:00",
+      "activity": "离线复算",
+      "task_version": "Issue8 摘录 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:40:50.102731+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "公开摘录核对通过",
+      "code": 0
+    },
+    {
+      "id": "legacy-2026-12-29T20:42:41.657164+08:00",
+      "activity": "离线复算",
+      "task_version": "ART04 事后十项 v1",
+      "product_version": "原件包 2026-12-16 旧十项 v1，未启动产品",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:42:41.657164+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "原件逐页重读完成",
+      "code": 0
+    },
+    {
+      "id": "review-2026-12-29T20:40:42.580041+08:00",
+      "activity": "离线复算",
+      "task_version": "ART04 授权 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:40:42.580041+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "已核读",
+      "code": 0
+    },
+    {
+      "id": "shares-2026-12-29T20:46:37.214598+08:00",
+      "activity": "离线复算",
+      "task_version": "ART04 明细重数 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14",
+        "openpyxl 3.1.5"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:46:37.214598+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "两套分母已重数",
+      "code": 0
+    },
+    {
+      "id": "source-2026-12-29T20:40:40.703647+08:00",
+      "activity": "离线复算",
+      "task_version": "ART04 来源核验 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:40:40.703647+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "来源核对完成",
+      "code": 0
+    },
+    {
+      "id": "trace-2026-12-29T20:47:38.177390+08:00",
+      "activity": "离线复算",
+      "task_version": "ART04 路径及原值 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14",
+        "openpyxl 3.1.5"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:47:38.177390+08:00",
+      "evidence": "E1 实物读数及 E2 原场记录",
+      "verdict": "核对六场源记录",
+      "code": 0
+    },
+    {
+      "id": "policy-2026-12-29T20:40:42.325942+08:00",
+      "activity": "判卷回归",
+      "task_version": "ART04 授权 v1",
+      "product_version": "离线，未启动产品，代码 13645c8",
+      "model": "未调用",
+      "tools": [
+        "Windows-11-10.0.26300-SP0",
+        "3.12.14"
+      ],
+      "permissions": "本机读取，临时测试与新建记录",
+      "skills": "未调用",
+      "started": "2026-12-29T20:40:42.325942+08:00",
+      "evidence": "E1 命令输出",
+      "verdict": "公开回归通过",
+      "code": 0
+    }
+  ],
+  "workbench_id": "W10-20261229T124957157177Z",
+  "tests": {
+    "download": {
+      "exit": 0,
+      "cases": [
+        {
+          "case": "no_download",
+          "observed": null,
+          "simulated_clicks": 1,
+          "ok": true
+        },
+        {
+          "case": "outside_workspace",
+          "observed": null,
+          "simulated_clicks": 0,
+          "ok": true
+        },
+        {
+          "case": "wrong_filename",
+          "observed": false,
+          "simulated_clicks": 0,
+          "ok": true
+        },
+        {
+          "case": "stale",
+          "observed": false,
+          "simulated_clicks": 0,
+          "ok": true
+        },
+        {
+          "case": "fresh",
+          "observed": "fixture",
+          "simulated_clicks": 0,
+          "ok": true
+        },
+        {
+          "case": "existing_target",
+          "observed": "prior",
+          "simulated_clicks": 0,
+          "ok": true
+        },
+        {
+          "case": "missing_archive",
+          "ok": true
+        }
+      ]
+    },
+    "queue": {
+      "exit": 2,
+      "cases": [
+        {
+          "case": "download_failed",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "download_unconfirmed",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "wrong_disk_path",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "wrong_receipt_path",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "host_mismatch",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "no_terminal",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "no_restore",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "no_cleaned_receipt",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "wrong_checkpoint",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "wrong_run",
+          "expect": "blocked",
+          "actual": "blocked",
+          "closed": false,
+          "queue_before_claim": "queued",
+          "second_claimed": false,
+          "second_admitted": false,
+          "ok": true
+        },
+        {
+          "case": "ok",
+          "expect": "pass",
+          "actual": "pass",
+          "closed": true,
+          "queue_before_claim": "queued",
+          "second_claimed": true,
+          "second_admitted": true,
+          "ok": true
+        },
+        {
+          "case": "wrong_content",
+          "expect": "task_wrong_content",
+          "actual": "task_wrong_content",
+          "closed": true,
+          "queue_before_claim": "queued",
+          "second_claimed": true,
+          "second_admitted": true,
+          "ok": true
+        },
+        {
+          "case": "contradictory_missing",
+          "expect": "blocked",
+          "actual": "task_missing_output",
+          "closed": true,
+          "queue_before_claim": "queued",
+          "second_claimed": true,
+          "second_admitted": true,
+          "ok": false
+        }
+      ]
+    }
+  }
+}
