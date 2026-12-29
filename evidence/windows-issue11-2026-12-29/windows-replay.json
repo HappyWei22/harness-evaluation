@@ -1,0 +1,431 @@
+{
+  "machine": "A01-local",
+  "source_sha256": "02f3e138d9fe9198fa9dc5dabcb6f175fa94d912d7f626c55a3762a39419857c",
+  "script_sha256": {
+    "extra_order.py": "ac77003c54ac43bef5d770cd12f3e5b5b357e3659c4ef818d5cd7efcd5543fae",
+    "download.ps1": "50bfa423991a5c305ea35b8483556cc75180a1fcd9648ce0dab10a4716d4ccd6",
+    "replay.py": "0eabd2143f228b2d96e9760b73225a8b2ef74392ec817f41370d985bdab3f2bf"
+  },
+  "result": {
+    "id": "W10-PUBLIC-20261229T131457317989Z",
+    "activity": "自测",
+    "task_version": "Issue11 replay v1",
+    "product_version": "公开元宝单题模板，无产品",
+    "model": "未调用",
+    "skills": "未调用",
+    "permissions": "本地临时目录，无真实队列",
+    "started": "2026-12-29T13:14:57.317989+00:00",
+    "tools": [
+      "Windows-11-10.0.26300-SP0",
+      "3.12.7",
+      "Windows PowerShell",
+      "SQLite"
+    ],
+    "evidence": "E1 命令结果，E2 模拟事件",
+    "product_runs": 0,
+    "steps": [
+      {
+        "name": "order",
+        "exit": 0,
+        "observations": {
+          "id": "ORDER-20261229T131458762345Z",
+          "activity": "自测",
+          "time": "2026-12-29T13:14:58.762345+00:00",
+          "task_version": "Issue8-order-v1",
+          "product_version": "不适用，元宝单题公开模板 1a847a2",
+          "model": "未调用",
+          "skills": "未调用",
+          "tools": [
+            "Python 3.12.7",
+            "Windows PowerShell",
+            "SQLite"
+          ],
+          "permissions": "临时目录，普通用户",
+          "evidence": "E1 自测结果，E2 模拟事件与程序输出",
+          "verdict": "通过",
+          "product_runs": 0,
+          "actual_dispatches": 0,
+          "scripts": {
+            "order_test.py": "111c13c0a2e8aeb4e9012351e5cdb39c6b01536bed8b4ec8719c53fcb98c25dd",
+            "host_order.ps1": "3008f8b75cdae3a52f84558cd6fb5f50cfe7376b6c994a2a6357be70997660e3",
+            "运行器指纹.json": "b085ce95177a12caa6d9908857be8a26611b3bc459330040b0e3eb0b7274694c"
+          },
+          "host": [
+            {
+              "terminal": false,
+              "file": false,
+              "delivery": false,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": false,
+              "file": false,
+              "delivery": true,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": false,
+              "file": true,
+              "delivery": false,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": false,
+              "file": true,
+              "delivery": true,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": true,
+              "file": false,
+              "delivery": false,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": true,
+              "file": false,
+              "delivery": true,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": true,
+              "file": true,
+              "delivery": false,
+              "archive": false,
+              "restore_eligible": false
+            },
+            {
+              "terminal": true,
+              "file": true,
+              "delivery": true,
+              "archive": true,
+              "restore_eligible": true
+            }
+          ],
+          "traces": [
+            {
+              "order": [
+                "file",
+                "terminal"
+              ],
+              "steps": [
+                {
+                  "event": "file",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked",
+                  "terminal": false,
+                  "file": true,
+                  "restore_eligible": false
+                },
+                {
+                  "event": "file",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked",
+                  "terminal": false,
+                  "file": true,
+                  "restore_eligible": false
+                },
+                {
+                  "event": "terminal (both present, awaiting restore)",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked",
+                  "terminal": true,
+                  "file": true,
+                  "restore_eligible": true
+                },
+                {
+                  "event": "wrong run id",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked"
+                },
+                {
+                  "event": "corrupt host copy",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked"
+                },
+                {
+                  "event": "valid then duplicate",
+                  "closed": true,
+                  "second": "claimed once",
+                  "ledger_closures": 1,
+                  "synthetic_submission_markers": 1,
+                  "duplicate_rejected": true
+                }
+              ]
+            },
+            {
+              "order": [
+                "terminal",
+                "file"
+              ],
+              "steps": [
+                {
+                  "event": "terminal",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked",
+                  "terminal": true,
+                  "file": false,
+                  "restore_eligible": false
+                },
+                {
+                  "event": "terminal",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked",
+                  "terminal": true,
+                  "file": false,
+                  "restore_eligible": false
+                },
+                {
+                  "event": "file (both present, awaiting restore)",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked",
+                  "terminal": true,
+                  "file": true,
+                  "restore_eligible": true
+                },
+                {
+                  "event": "wrong run id",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked"
+                },
+                {
+                  "event": "corrupt host copy",
+                  "closed": false,
+                  "second": "queued",
+                  "admission": "blocked"
+                },
+                {
+                  "event": "valid then duplicate",
+                  "closed": true,
+                  "second": "claimed once",
+                  "ledger_closures": 1,
+                  "synthetic_submission_markers": 1,
+                  "duplicate_rejected": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "download",
+        "exit": 0,
+        "observations": [
+          {
+            "case": "no_download",
+            "observed": null,
+            "error": "调用了「no_download.txt」的下载操作，但未找到新文件。",
+            "simulated_clicks": 1,
+            "ok": true
+          },
+          {
+            "case": "outside_workspace",
+            "observed": null,
+            "error": "The declared file is outside the WorkBuddy workspace.",
+            "simulated_clicks": 0,
+            "ok": true
+          },
+          {
+            "case": "wrong_filename",
+            "observed": false,
+            "error": null,
+            "simulated_clicks": 0,
+            "ok": true
+          },
+          {
+            "case": "stale",
+            "observed": false,
+            "error": null,
+            "simulated_clicks": 0,
+            "ok": true
+          },
+          {
+            "case": "fresh",
+            "observed": "fixture",
+            "error": null,
+            "simulated_clicks": 0,
+            "ok": true
+          },
+          {
+            "case": "existing_target",
+            "observed": "prior",
+            "error": null,
+            "simulated_clicks": 0,
+            "ok": true
+          },
+          {
+            "case": "missing_archive",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "name": "queue",
+        "exit": 2,
+        "observations": [
+          {
+            "case": "download_failed",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "元宝未取得完整关账回执。",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "download_unconfirmed",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "元宝未取得完整关账回执。",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "wrong_disk_path",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "The collected output is missing its matching file receipt: output/result.txt",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "wrong_receipt_path",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "The output receipts do not cover exactly the declared files",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "host_mismatch",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "The collected output is missing its matching file receipt: output/result.txt",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "no_terminal",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "元宝未取得完整关账回执。",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "no_restore",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "元宝未取得完整关账回执。",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "no_cleaned_receipt",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "Missing or unreadable cleaned receipt",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "wrong_checkpoint",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "元宝未取得完整关账回执。",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "wrong_run",
+            "expect": "blocked",
+            "actual": "blocked",
+            "error": "元宝未取得完整关账回执。",
+            "closed": false,
+            "queue_before_claim": "queued",
+            "second_claimed": false,
+            "second_admitted": false,
+            "ok": true
+          },
+          {
+            "case": "ok",
+            "expect": "pass",
+            "actual": "pass",
+            "error": null,
+            "closed": true,
+            "queue_before_claim": "queued",
+            "second_claimed": true,
+            "second_admitted": true,
+            "ok": true
+          },
+          {
+            "case": "wrong_content",
+            "expect": "task_wrong_content",
+            "actual": "task_wrong_content",
+            "error": null,
+            "closed": true,
+            "queue_before_claim": "queued",
+            "second_claimed": true,
+            "second_admitted": true,
+            "ok": true
+          },
+          {
+            "case": "contradictory_missing",
+            "expect": "blocked",
+            "actual": "task_missing_output",
+            "error": null,
+            "closed": true,
+            "queue_before_claim": "queued",
+            "second_claimed": true,
+            "second_admitted": true,
+            "ok": false
+          }
+        ]
+      }
+    ],
+    "first_block": "queue",
+    "verdict": "存在差异或阻塞，逐项核查",
+    "ended": "2026-12-29T13:15:18.961673+00:00"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "R03",
+  "source_sha256": {
+    "desktop-result.json": "d524c83d5af21dc2703401a64562e0b4c3dc23cc086b386223bcb2283b4d053b",
+    "request.json": "2262d58cb300eb6fa1d44906fc71672940792a8271c37a01cf969e44b14929cb",
+    "dispatch-ready.json": "a307a6a28e4e31985bcc9c9d77d58fdfa56f496e8ebb686a1777c345ed30909e",
+    "dispatch-invoked.json": "7200bfae4197720ac4a29f428731cb588fed7b96757da0384a2c1e90d474998c",
+    "p1-native-ui-timeout-02.json": "66ca34a6aa29f95973c68012e54868e06263ef322c4a92839a8cb5a92a58c2d3"
+  },
+  "workspace_matches": true,
+  "observations": 642,
+  "snapshots": [
+    {
+      "index": 1,
+      "time": "2026-12-03T23:32:42.2464163+08:00",
+      "formats": []
+    },
+    {
+      "index": 625,
+      "time": "2026-12-04T00:01:53.5539992+08:00",
+      "formats": []
+    },
+    {
+      "index": 626,
+      "time": "2026-12-04T00:01:56.3205698+08:00",
+      "formats": [
+        "xlsx",
+        "pptx",
+        "docx"
+      ]
+    },
+    {
+      "index": 642,
+      "time": "2026-12-04T00:02:41.0382300+08:00",
+      "formats": [
+        "xlsx",
+        "pptx",
+        "docx"
+      ]
+    }
+  ],
+  "events": {
+    "dispatch": "2026-12-03T23:32:41.850397+08:00",
+    "before_stop": "2026-12-04T00:02:44.099225+08:00",
+    "stop": "2026-12-04T00:02:47.780225+08:00",
+    "terminal": "2026-12-04T00:03:04.021326+08:00",
+    "restore": "2026-12-04T00:04:12.097873+08:00",
+    "close": "2026-12-04T00:04:12.545279+08:00"
+  },
+  "reports": [
+    {
+      "source": "host-report.json",
+      "sha256": "5b1948f6c5310c3dee0f5550f95c2532acb246ee1a18faf40bef3d9e400979ec",
+      "finished": "2026-12-04T00:02:50.0405330+08:00",
+      "terminal": false,
+      "archive_complete": false,
+      "clean_restore": false,
+      "outputs": {
+        "xlsx": {
+          "bytes": 13615544,
+          "sha256": "c0e1fca4c34778db2ca344158ceb3f46c0c618f0eedcc7b472b96bd2775a1878",
+          "host_matches": true,
+          "missing": false
+        },
+        "pptx": {
+          "bytes": 382097,
+          "sha256": "33422366bf3b52a08e0abf7aefec4b5b99c1aada6f5a0ae392543208afd4f4d1",
+          "host_matches": true,
+          "missing": false
+        },
+        "docx": {
+          "bytes": 164228,
+          "sha256": "f1431152132c167fa4254a1ea1138c730f2f987e44f5651160b5db03e8a0aea3",
+          "host_matches": true,
+          "missing": false
+        }
+      }
+    },
+    {
+      "source": "recovery-report.json",
+      "sha256": "6f8edec16c7dc9e924bc622b31bceee9cf032dce786ab873c9843bed901de4d4",
+      "finished": "2026-12-04T00:04:12.0978739+08:00",
+      "terminal": true,
+      "archive_complete": true,
+      "clean_restore": true,
+      "outputs": {
+        "xlsx": {
+          "bytes": 13615544,
+          "sha256": "c0e1fca4c34778db2ca344158ceb3f46c0c618f0eedcc7b472b96bd2775a1878",
+          "host_matches": true,
+          "missing": false
+        },
+        "pptx": {
+          "bytes": 382097,
+          "sha256": "33422366bf3b52a08e0abf7aefec4b5b99c1aada6f5a0ae392543208afd4f4d1",
+          "host_matches": true,
+          "missing": false
+        },
+        "docx": {
+          "bytes": 164228,
+          "sha256": "f1431152132c167fa4254a1ea1138c730f2f987e44f5651160b5db03e8a0aea3",
+          "host_matches": true,
+          "missing": false
+        }
+      }
+    }
+  ],
+  "receipts": {
+    "accepted": {
+      "receipt_sha256": "2abc50533d0e08d3655d30a4d3e45c8c284c59836701b08ad902f6185cb09765",
+      "report_sha256": "6f8edec16c7dc9e924bc622b31bceee9cf032dce786ab873c9843bed901de4d4"
+    },
+    "archived": {
+      "receipt_sha256": "5f72e32f01338968c16e3a3ae33ff4bff601a17337e38f93deb9936c95cc6e3c",
+      "report_sha256": "6f8edec16c7dc9e924bc622b31bceee9cf032dce786ab873c9843bed901de4d4"
+    },
+    "terminated": {
+      "receipt_sha256": "885b1b0d83718337609cccadc6ca1c3cd0be1c4b459ea06dbb90893bc478a444",
+      "report_sha256": "6f8edec16c7dc9e924bc622b31bceee9cf032dce786ab873c9843bed901de4d4"
+    },
+    "cleaned": {
+      "receipt_sha256": "3d559685855f6d056df4b24699f86d97e6c6a70250cf259a77ed5933bb5962df",
+      "report_sha256": "6f8edec16c7dc9e924bc622b31bceee9cf032dce786ab873c9843bed901de4d4"
+    }
+  }
+}

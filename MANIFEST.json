@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "scope": "本公开包实际文件指纹，排除本清单自身。",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 1484,
-      "sha256": "6cfed877d801d82ab7d0f91ef6ac85f42f0dac8b4b7e1f6a44076692d43526e5"
+      "bytes": 1550,
+      "sha256": "9d03c0561cb7a8daa65fd06e78f37a19a24fd20668461e1517672edf6916d1f7"
     },
     {
       "path": ".gitignore",
@@ -14,8 +14,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 18976,
-      "sha256": "640577ab302b49d704a7a4f8819076082017b131ee7159d01bd158d8f68c6d7f"
+      "bytes": 19235,
+      "sha256": "a9bf7dde797aa00755a1d005277651dae767899e8d023a2c1cb172c48d64eec0"
     },
     {
       "path": "PROVENANCE.json",
@@ -24,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7825,
-      "sha256": "3338d484b31d4b369059881b3dee8f9bfdaaf05a448bcd21285765b913654f0d"
+      "bytes": 8142,
+      "sha256": "e46b1cf6f7661623860cda7ee599b43977411125fdc74bd19720099152c981a0"
     },
     {
       "path": "cases/ART01/README.md",
@@ -9781,6 +9781,56 @@
       "path": "docs/周报/第8周周报.md",
       "bytes": 9993,
       "sha256": "6e61e7c8b6de51616723c4f979af6b52f95a6401b3010cd0e39ec9136f60ca82"
+    },
+    {
+      "path": "docs/阶段进展/第10周反馈后累计报告.md",
+      "bytes": 6017,
+      "sha256": "05f3efeecdb893cc803f485f5882157b8f50ba386df6f4aa54ae4f666cf4257c"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/download.ps1",
+      "bytes": 3880,
+      "sha256": "50bfa423991a5c305ea35b8483556cc75180a1fcd9648ce0dab10a4716d4ccd6"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/extra_order.py",
+      "bytes": 5660,
+      "sha256": "ac77003c54ac43bef5d770cd12f3e5b5b357e3659c4ef818d5cd7efcd5543fae"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/observations.json",
+      "bytes": 20069,
+      "sha256": "1a95da591d019c76e754bbe805284b4b762530cd1f672c0cac460f5d2852d560"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/r03-receipts.json",
+      "bytes": 4137,
+      "sha256": "522bcafe2f7923014fbea91a1855e1c053966897841b056b94d797a8d424606f"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/README.md",
+      "bytes": 5987,
+      "sha256": "49d445269e57d5f9443aca694de5fd9f5ebfff1f38c14f7b351c2e99232e788f"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/replay.py",
+      "bytes": 3699,
+      "sha256": "0eabd2143f228b2d96e9760b73225a8b2ef74392ec817f41370d985bdab3f2bf"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/review-excerpts.json",
+      "bytes": 9409,
+      "sha256": "de77ed138b4b4179c6888e2d5226fad6679791da1b59b3ee632b56804aad87fb"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/verify.py",
+      "bytes": 5604,
+      "sha256": "cf05b0ebb934441a72e04432f758c458aa57909601deb19b56be968dcd8b932f"
+    },
+    {
+      "path": "evidence/windows-issue11-2026-12-29/windows-replay.json",
+      "bytes": 13590,
+      "sha256": "c94a24e02b965cf8d4bcceee8ee5d0de1719b9a8c90e3f18eb40d64986562a81"
     }
   ]
 }
