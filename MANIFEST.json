@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-26",
   "scope": "本公开包实际文件指纹，排除本清单自身。",
   "files": [
     {
@@ -596,6 +596,31 @@
       "path": "cases/STOP03B/输入指纹.json",
       "bytes": 1502,
       "sha256": "a48ad7e86f9bb7eaad8da387e8ac23927e21fb553847c6f770d4a2bfb8636cfa"
+    },
+    {
+      "path": "checks/art04_authorization/README.md",
+      "bytes": 7323,
+      "sha256": "bcfdefa08a3d14b87f10fb29f090a6155b798c347585505a19ef68dbea683ebb"
+    },
+    {
+      "path": "checks/art04_authorization/office.py",
+      "bytes": 9812,
+      "sha256": "542f083846dff0c258f54989f52c8ee8c11d4b8cb1f29902332ba2aa83665f8a"
+    },
+    {
+      "path": "checks/art04_authorization/policy.py",
+      "bytes": 12693,
+      "sha256": "dafd0c76f7f59002c154a3e26fc62111b9f7ee0b72f11a820f04e4e24b402712"
+    },
+    {
+      "path": "checks/art04_authorization/review.py",
+      "bytes": 14516,
+      "sha256": "cf5456c28018eded4ed60755f968dad485defb0d066b29b5ff00f516be9c65f6"
+    },
+    {
+      "path": "checks/art04_authorization/test_policy.py",
+      "bytes": 6948,
+      "sha256": "ce258b45932a310dac151c2ff3a88a4a6ab9116259346cf241d2a533e416028d"
     },
     {
       "path": "checks/calibrate_observability.py",
